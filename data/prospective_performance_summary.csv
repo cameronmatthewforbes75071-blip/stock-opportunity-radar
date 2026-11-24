@@ -1,7 +1,7 @@
 horizon_days,comparability_group,score_bucket,observations,distinct_tickers,distinct_snapshot_dates,mean_raw_price_change_pct,median_raw_price_change_pct,min_raw_price_change_pct,max_raw_price_change_pct,positive_change_pct,benchmark_matched_count,benchmark_comparison_status
-7,complete_four_components,bottom_quartile,55,13,8,-5.5499,-0.8985,-33.6817,10.6854,47.27,0,WITHHELD_price_adjustment_unverified
-7,complete_four_components,middle_half,138,24,8,-3.4694,-1.1198,-27.2417,42.5987,43.48,0,WITHHELD_price_adjustment_unverified
-7,complete_four_components,top_quartile,74,13,7,-6.9591,-9.5181,-25.7241,11.3416,32.43,0,WITHHELD_price_adjustment_unverified
-7,partial_components_not_directly_comparable,bottom_quartile,266,50,8,-2.8144,-2.6293,-41.9214,31.2575,45.11,0,WITHHELD_price_adjustment_unverified
-7,partial_components_not_directly_comparable,middle_half,531,97,8,-0.9023,0.4036,-50.3892,46.6373,53.48,0,WITHHELD_price_adjustment_unverified
-7,partial_components_not_directly_comparable,top_quartile,225,37,8,-3.8332,-2.0184,-36.8977,36.8011,40.0,0,WITHHELD_price_adjustment_unverified
+7,complete_four_components,bottom_quartile,87,14,9,-4.3891,-0.7599,-44.612,10.6854,49.43,0,WITHHELD_price_adjustment_unverified
+7,complete_four_components,middle_half,156,25,9,-4.0291,-2.2472,-27.2417,42.5987,39.74,0,WITHHELD_price_adjustment_unverified
+7,complete_four_components,top_quartile,87,13,9,-9.1782,-10.8277,-45.784,11.3416,28.74,0,WITHHELD_price_adjustment_unverified
+7,partial_components_not_directly_comparable,bottom_quartile,305,51,9,-3.111,-2.6293,-41.9214,31.2575,41.97,0,WITHHELD_price_adjustment_unverified
+7,partial_components_not_directly_comparable,middle_half,619,98,9,-0.8985,0.2028,-50.3892,46.6373,51.86,0,WITHHELD_price_adjustment_unverified
+7,partial_components_not_directly_comparable,top_quartile,254,41,9,-3.0989,-1.1623,-36.8977,36.8011,43.7,0,WITHHELD_price_adjustment_unverified

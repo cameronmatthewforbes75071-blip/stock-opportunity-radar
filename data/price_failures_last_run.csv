@@ -1,2 +1,8 @@
 ticker,reason,failure_class
-ZOAR,Less than 20 daily observations,insufficient_history
+CLYD,Less than 20 daily observations,insufficient_history
+CZZL,Less than 20 daily observations,insufficient_history
+EVRL,Less than 20 daily observations,insufficient_history
+VESI,Less than 20 daily observations,insufficient_history
+ANT,Less than 20 daily observations,insufficient_history
+AVZO,Less than 20 daily observations,insufficient_history
+BRNX,Less than 20 daily observations,insufficient_history
