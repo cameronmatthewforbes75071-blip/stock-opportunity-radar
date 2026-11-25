@@ -1,13 +1,13 @@
 {
   "version": "6.4",
-  "run_utc": "2026-11-24T00:19:53.656916+00:00",
+  "run_utc": "2026-11-25T05:40:12.554276+00:00",
   "integrity_status": "PASS",
-  "snapshot_count": 2094,
-  "spy_ledger_entries": 12,
-  "diagnostic_rows": 2106,
-  "distinct_price_date_steps_checked": 888,
+  "snapshot_count": 2190,
+  "spy_ledger_entries": 13,
+  "diagnostic_rows": 2203,
+  "distinct_price_date_steps_checked": 916,
   "large_price_steps_requiring_review": 5,
-  "conflicting_same_date_groups": 24,
+  "conflicting_same_date_groups": 25,
   "conflicting_same_date_details": [
     {
       "record_type": "equity",
@@ -137,6 +137,13 @@
     },
     {
       "record_type": "equity",
+      "ticker": "DHR",
+      "price_date": "2026-11-23",
+      "distinct_recorded_prices": 2,
+      "kind": "POSSIBLE_PRECISION_VARIATION"
+    },
+    {
+      "record_type": "equity",
       "ticker": "NE",
       "price_date": "2026-10-29",
       "distinct_recorded_prices": 2,
@@ -180,9 +187,9 @@
   ],
   "row_flags": {
     "NO_PRIOR_DISTINCT_DATE": 509,
-    "NO_LARGE_STEP_DETECTED": 1544,
+    "NO_LARGE_STEP_DETECTED": 1639,
     "LARGE_STEP_REVIEW": 5,
-    "SAME_DATE_PRICE_CONFLICT": 48
+    "SAME_DATE_PRICE_CONFLICT": 50
   },
   "equity_adjustment_verified": false,
   "spy_adjustment_verified": false,
