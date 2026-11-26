@@ -1,13 +1,13 @@
 {
   "version": "6.4",
-  "run_utc": "2026-11-25T05:40:12.554276+00:00",
+  "run_utc": "2026-11-26T05:21:42.754397+00:00",
   "integrity_status": "PASS",
-  "snapshot_count": 2190,
-  "spy_ledger_entries": 13,
-  "diagnostic_rows": 2203,
-  "distinct_price_date_steps_checked": 916,
+  "snapshot_count": 2310,
+  "spy_ledger_entries": 14,
+  "diagnostic_rows": 2324,
+  "distinct_price_date_steps_checked": 940,
   "large_price_steps_requiring_review": 5,
-  "conflicting_same_date_groups": 25,
+  "conflicting_same_date_groups": 26,
   "conflicting_same_date_details": [
     {
       "record_type": "equity",
@@ -158,6 +158,13 @@
     },
     {
       "record_type": "equity",
+      "ticker": "MANH",
+      "price_date": "2026-11-24",
+      "distinct_recorded_prices": 2,
+      "kind": "POSSIBLE_PRECISION_VARIATION"
+    },
+    {
+      "record_type": "equity",
       "ticker": "NWE",
       "price_date": "2026-10-29",
       "distinct_recorded_prices": 2,
@@ -187,9 +194,9 @@
   ],
   "row_flags": {
     "NO_PRIOR_DISTINCT_DATE": 509,
-    "NO_LARGE_STEP_DETECTED": 1639,
+    "NO_LARGE_STEP_DETECTED": 1757,
     "LARGE_STEP_REVIEW": 5,
-    "SAME_DATE_PRICE_CONFLICT": 50
+    "SAME_DATE_PRICE_CONFLICT": 53
   },
   "equity_adjustment_verified": false,
   "spy_adjustment_verified": false,
