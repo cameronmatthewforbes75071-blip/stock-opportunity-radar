@@ -3,6 +3,6 @@ horizon_days,comparability_group,score_bucket,raw_observations,unique_tickers,un
 7,complete_four_components,middle_half,165,25,10,22,143,-2.4323,-1.4282,45.45,DESCRIPTIVE_ONLY_NOT_INDEPENDENCE_PROOF
 7,complete_four_components,not_ranked,1,1,1,0,1,,,,DESCRIPTIVE_ONLY_NOT_INDEPENDENCE_PROOF
 7,complete_four_components,top_quartile,95,13,9,13,82,-6.0865,-1.8988,46.15,DESCRIPTIVE_ONLY_NOT_INDEPENDENCE_PROOF
-7,partial_components_not_directly_comparable,bottom_quartile,328,53,11,47,281,-2.7649,0.4198,51.06,DESCRIPTIVE_ONLY_NOT_INDEPENDENCE_PROOF
-7,partial_components_not_directly_comparable,middle_half,651,102,11,89,562,-0.5614,1.1828,58.43,DESCRIPTIVE_ONLY_NOT_INDEPENDENCE_PROOF
+7,partial_components_not_directly_comparable,bottom_quartile,329,53,11,47,282,-2.7649,0.4198,51.06,DESCRIPTIVE_ONLY_NOT_INDEPENDENCE_PROOF
+7,partial_components_not_directly_comparable,middle_half,653,102,11,89,564,-0.5614,1.1828,58.43,DESCRIPTIVE_ONLY_NOT_INDEPENDENCE_PROOF
 7,partial_components_not_directly_comparable,top_quartile,269,42,10,37,232,-2.7735,-0.5379,45.95,DESCRIPTIVE_ONLY_NOT_INDEPENDENCE_PROOF

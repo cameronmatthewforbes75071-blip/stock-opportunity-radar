@@ -1,14 +1,14 @@
 {
-  "run_utc": "2026-11-26T05:21:36.124449+00:00",
+  "run_utc": "2026-11-27T05:17:55.730464+00:00",
   "audit_version": "5.6",
   "baseline_initialized_this_run": false,
   "integrity_status": "PASS",
   "integrity_violations": [],
   "ledger_details": {
     "snapshots": {
-      "rows": 2310,
-      "new_fingerprints": 120,
-      "previous_fingerprints": 2190,
+      "rows": 2470,
+      "new_fingerprints": 160,
+      "previous_fingerprints": 2310,
       "duplicate_keys": 0,
       "changed_prior_rows": 0,
       "missing_prior_rows": 0,
@@ -16,9 +16,9 @@
       "examples_missing": []
     },
     "outcomes": {
-      "rows": 1596,
-      "new_fingerprints": 9,
-      "previous_fingerprints": 1587,
+      "rows": 1599,
+      "new_fingerprints": 3,
+      "previous_fingerprints": 1596,
       "duplicate_keys": 0,
       "changed_prior_rows": 0,
       "missing_prior_rows": 0,
@@ -26,9 +26,9 @@
       "examples_missing": []
     },
     "spy": {
-      "rows": 14,
+      "rows": 15,
       "new_fingerprints": 1,
-      "previous_fingerprints": 13,
+      "previous_fingerprints": 14,
       "duplicate_keys": 0,
       "changed_prior_rows": 0,
       "missing_prior_rows": 0,
@@ -36,20 +36,20 @@
       "examples_missing": []
     }
   },
-  "snapshot_count": 2310,
-  "snapshot_spy_baseline_present": 2062,
+  "snapshot_count": 2470,
+  "snapshot_spy_baseline_present": 2222,
   "snapshot_spy_baseline_missing": 248,
-  "spy_baseline_coverage_pct": 89.26,
+  "spy_baseline_coverage_pct": 89.96,
   "snapshot_invalid_prices": 0,
   "snapshot_invalid_dates": 0,
   "snapshot_future_or_out_of_order_dates": 0,
   "snapshot_stale_reference_price_gt_5_calendar_days": 0,
-  "outcome_count": 1596,
+  "outcome_count": 1599,
   "outcome_invalid_prices": 0,
   "outcome_premature_or_invalid_horizon": 0,
   "outcome_spy_matched_count": 0,
-  "outcome_spy_unmatched_count": 1596,
-  "spy_entries": 14,
+  "outcome_spy_unmatched_count": 1599,
+  "spy_entries": 15,
   "spy_invalid_rows": 0,
   "notes": "First manifest establishes integrity baseline only; it cannot verify unchanged historical data predating V5.6. No historical backfill or return claim. Benchmark price adjustments may differ from equity price adjustments."
 }

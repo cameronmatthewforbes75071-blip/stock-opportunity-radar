@@ -1595,3 +1595,6 @@ RPRX,2026-11-18,7,partial_components_not_directly_comparable,67.4,middle_half,20
 QLYS,2026-11-18,7,complete_four_components,65.4,middle_half,2026-11-17,2026-11-25,12.42916,unavailable,,,valid_observation
 RVTY,2026-11-18,7,partial_components_not_directly_comparable,63.0,middle_half,2026-11-17,2026-11-25,2.05022,unavailable,,,valid_observation
 RHI,2026-11-18,7,partial_components_not_directly_comparable,51.2,bottom_quartile,2026-11-17,2026-11-25,-5.44756,unavailable,,,valid_observation
+TEAM,2026-11-18,7,partial_components_not_directly_comparable,70.5,middle_half,2026-11-17,2026-11-25,2.41879,unavailable,,,valid_observation
+TENB,2026-11-18,7,partial_components_not_directly_comparable,62.6,middle_half,2026-11-17,2026-11-25,18.39379,unavailable,,,valid_observation
+TBCH,2026-11-18,7,partial_components_not_directly_comparable,55.1,bottom_quartile,2026-11-17,2026-11-25,-2.79504,unavailable,,,valid_observation

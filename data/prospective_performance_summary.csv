@@ -3,6 +3,6 @@ horizon_days,comparability_group,score_bucket,observations,distinct_tickers,dist
 7,complete_four_components,middle_half,165,25,10,-4.8826,-2.3783,-30.6961,42.5987,38.18,0,WITHHELD_price_adjustment_unverified
 7,complete_four_components,not_ranked,1,1,1,-3.9727,-3.9727,-3.9727,-3.9727,0.0,0,WITHHELD_price_adjustment_unverified
 7,complete_four_components,top_quartile,95,13,9,-8.615,-10.2041,-45.784,11.3416,30.53,0,WITHHELD_price_adjustment_unverified
-7,partial_components_not_directly_comparable,bottom_quartile,328,53,11,-3.4564,-3.0168,-41.9214,31.2575,40.55,0,WITHHELD_price_adjustment_unverified
-7,partial_components_not_directly_comparable,middle_half,651,102,11,-0.7725,0.3115,-50.3892,46.6373,52.69,0,WITHHELD_price_adjustment_unverified
+7,partial_components_not_directly_comparable,bottom_quartile,329,53,11,-3.4543,-2.9992,-41.9214,31.2575,40.43,0,WITHHELD_price_adjustment_unverified
+7,partial_components_not_directly_comparable,middle_half,653,102,11,-0.7383,0.3172,-50.3892,46.6373,52.83,0,WITHHELD_price_adjustment_unverified
 7,partial_components_not_directly_comparable,top_quartile,269,42,10,-2.6655,-0.9146,-36.8977,36.8011,45.72,0,WITHHELD_price_adjustment_unverified

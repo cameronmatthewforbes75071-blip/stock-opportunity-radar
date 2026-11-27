@@ -1,3 +1,2 @@
 ticker,reason,failure_class
-RMTX,Less than 20 daily observations,insufficient_history
-BFLR,Less than 20 daily observations,insufficient_history
+YFOR,Less than 20 daily observations,insufficient_history
