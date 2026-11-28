@@ -1,9 +1,9 @@
 {
-  "run_utc": "2026-11-27T05:17:52+00:00",
-  "candidate_count": 2215,
+  "run_utc": "2026-11-28T04:55:36+00:00",
+  "candidate_count": 2223,
   "financial_validation_status_counts": {
-    "basic_checks_passed_not_audited": 1043,
-    "no_financial_data": 1003,
+    "basic_checks_passed_not_audited": 1061,
+    "no_financial_data": 993,
     "manual_validation_needed": 134,
     "unverified_provider_metadata": 35
   },
@@ -11,58 +11,58 @@
     "annual_period_old": 50,
     "profit_margin_scale_review": 17,
     "quarterly_period_old": 70,
-    "sec_provenance_not_established": 1028
+    "sec_provenance_not_established": 1018
   },
-  "with_any_financial_metric": 1212,
-  "with_all_five_financial_metrics": 105,
-  "with_sec_annual_provenance": 1183,
-  "with_sec_quarterly_provenance": 1183,
-  "with_quarterly_metrics": 1183,
+  "with_any_financial_metric": 1230,
+  "with_all_five_financial_metrics": 106,
+  "with_sec_annual_provenance": 1201,
+  "with_sec_quarterly_provenance": 1201,
+  "with_quarterly_metrics": 1201,
   "fundamental_check_older_than_90d": 0,
-  "fundamental_check_date_missing": 997,
+  "fundamental_check_date_missing": 987,
   "research_readiness_counts": {
-    "technical_discovery_only": 993,
-    "data_ready_for_manual_review": 977,
-    "partial_financial_research": 245
+    "data_ready_for_manual_review": 990,
+    "technical_discovery_only": 983,
+    "partial_financial_research": 250
   },
-  "financial_period_recent_460d_count": 1187,
-  "financial_period_missing_count": 1028,
+  "financial_period_recent_460d_count": 1205,
+  "financial_period_missing_count": 1018,
   "sec_reporting_class_counts": {
-    "unknown": 2115,
-    "foreign_issuer_form_observed": 94,
-    "other_or_no_recent_supported_form": 4,
+    "unknown": 2109,
+    "foreign_issuer_form_observed": 107,
+    "other_or_no_recent_supported_form": 5,
     "domestic_form_observed_but_metrics_missing": 2
   },
-  "financial_metric_coverage_pct": 36.32,
+  "financial_metric_coverage_pct": 36.73,
   "per_metric_coverage": {
     "revenue_growth": {
-      "available_count": 1111,
-      "missing_count": 1104,
-      "coverage_pct": 50.16
+      "available_count": 1127,
+      "missing_count": 1096,
+      "coverage_pct": 50.7
     },
     "earnings_growth": {
-      "available_count": 847,
-      "missing_count": 1368,
-      "coverage_pct": 38.24
+      "available_count": 860,
+      "missing_count": 1363,
+      "coverage_pct": 38.69
     },
     "profit_margin": {
-      "available_count": 1035,
-      "missing_count": 1180,
-      "coverage_pct": 46.73
+      "available_count": 1050,
+      "missing_count": 1173,
+      "coverage_pct": 47.23
     },
     "free_cash_flow": {
-      "available_count": 897,
-      "missing_count": 1318,
-      "coverage_pct": 40.5
+      "available_count": 912,
+      "missing_count": 1311,
+      "coverage_pct": 41.03
     },
     "trailing_pe": {
-      "available_count": 132,
-      "missing_count": 2083,
-      "coverage_pct": 5.96
+      "available_count": 133,
+      "missing_count": 2090,
+      "coverage_pct": 5.98
     }
   },
-  "quarterly_filing_date_recorded": 1183,
-  "annual_reporting_period_recorded": 1183,
-  "quarterly_reporting_period_recorded": 1183,
+  "quarterly_filing_date_recorded": 1201,
+  "annual_reporting_period_recorded": 1201,
+  "quarterly_reporting_period_recorded": 1201,
   "note": "V5.1 basic date, provenance and plausibility diagnostics are not financial-statement audits or investment ratings. V5.0 readiness is data sufficiency only, not an investment score. Coverage counts fields with numeric values, not financial accuracy or timeliness. SEC provenance uses saved retrieval timestamps; reported periods are separately extracted. Missing fields are not zero; no new investment score or performance claim."
 }

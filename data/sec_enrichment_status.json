@@ -1,22 +1,44 @@
 {
-  "run_utc": "2026-11-27T05:17:43+00:00",
+  "run_utc": "2026-11-28T04:55:24+00:00",
   "attempted": 50,
-  "annual_success": 26,
-  "quarterly_success": 26,
-  "any_sec_success": 26,
-  "both_sec_success": 26,
-  "no_sec_success": 24,
+  "annual_success": 18,
+  "quarterly_success": 18,
+  "any_sec_success": 18,
+  "both_sec_success": 18,
+  "no_sec_success": 32,
   "selected_never_attempted": 50,
   "selection_policy": "unchecked first, then existing technical score descending, with cooldowns; score is research-queue priority only",
-  "deferred_recent_no_data_failures": 61,
+  "deferred_recent_no_data_failures": 71,
   "configured_daily_limit": 50,
   "selected_with_missing_both_sec": 50,
   "selected_with_missing_one_sec": 0,
-  "annual_success_rate_pct": 52.0,
-  "quarterly_success_rate_pct": 52.0,
+  "annual_success_rate_pct": 36.0,
+  "quarterly_success_rate_pct": 36.0,
   "results_by_ticker": [
     {
-      "ticker": "SPOT",
+      "ticker": "AFG",
+      "annual_success": true,
+      "quarterly_success": true,
+      "annual_result": "OK",
+      "quarterly_result": "OK",
+      "reason_class": "other_or_unclassified",
+      "filing_type_class": "supported_metrics_found",
+      "recent_sec_form": "",
+      "filing_diagnostic_status": "not_needed"
+    },
+    {
+      "ticker": "AMPH",
+      "annual_success": true,
+      "quarterly_success": true,
+      "annual_result": "OK",
+      "quarterly_result": "OK",
+      "reason_class": "other_or_unclassified",
+      "filing_type_class": "supported_metrics_found",
+      "recent_sec_form": "",
+      "filing_diagnostic_status": "not_needed"
+    },
+    {
+      "ticker": "ASND",
       "annual_success": false,
       "quarterly_success": false,
       "annual_result": "No usable annual SEC XBRL metrics",
@@ -27,7 +49,7 @@
       "filing_diagnostic_status": "ok"
     },
     {
-      "ticker": "TRI",
+      "ticker": "BIP",
       "annual_success": false,
       "quarterly_success": false,
       "annual_result": "No usable annual SEC XBRL metrics",
@@ -38,7 +60,7 @@
       "filing_diagnostic_status": "ok"
     },
     {
-      "ticker": "ZIM",
+      "ticker": "CCEP",
       "annual_success": false,
       "quarterly_success": false,
       "annual_result": "No usable annual SEC XBRL metrics",
@@ -49,7 +71,7 @@
       "filing_diagnostic_status": "ok"
     },
     {
-      "ticker": "TRMD",
+      "ticker": "CHKP",
       "annual_success": false,
       "quarterly_success": false,
       "annual_result": "No usable annual SEC XBRL metrics",
@@ -60,7 +82,7 @@
       "filing_diagnostic_status": "ok"
     },
     {
-      "ticker": "TBBB",
+      "ticker": "AER",
       "annual_success": false,
       "quarterly_success": false,
       "annual_result": "No usable annual SEC XBRL metrics",
@@ -71,40 +93,7 @@
       "filing_diagnostic_status": "ok"
     },
     {
-      "ticker": "STOK",
-      "annual_success": true,
-      "quarterly_success": true,
-      "annual_result": "OK",
-      "quarterly_result": "OK",
-      "reason_class": "other_or_unclassified",
-      "filing_type_class": "supported_metrics_found",
-      "recent_sec_form": "",
-      "filing_diagnostic_status": "not_needed"
-    },
-    {
-      "ticker": "SUPN",
-      "annual_success": true,
-      "quarterly_success": true,
-      "annual_result": "OK",
-      "quarterly_result": "OK",
-      "reason_class": "other_or_unclassified",
-      "filing_type_class": "supported_metrics_found",
-      "recent_sec_form": "",
-      "filing_diagnostic_status": "not_needed"
-    },
-    {
-      "ticker": "TGLS",
-      "annual_success": true,
-      "quarterly_success": true,
-      "annual_result": "OK",
-      "quarterly_result": "OK",
-      "reason_class": "other_or_unclassified",
-      "filing_type_class": "supported_metrics_found",
-      "recent_sec_form": "",
-      "filing_diagnostic_status": "not_needed"
-    },
-    {
-      "ticker": "SU",
+      "ticker": "ASTL",
       "annual_success": false,
       "quarterly_success": false,
       "annual_result": "No usable annual SEC XBRL metrics",
@@ -115,18 +104,7 @@
       "filing_diagnostic_status": "ok"
     },
     {
-      "ticker": "SHAK",
-      "annual_success": true,
-      "quarterly_success": true,
-      "annual_result": "OK",
-      "quarterly_result": "OK",
-      "reason_class": "other_or_unclassified",
-      "filing_type_class": "supported_metrics_found",
-      "recent_sec_form": "",
-      "filing_diagnostic_status": "not_needed"
-    },
-    {
-      "ticker": "SNN",
+      "ticker": "BTI",
       "annual_success": false,
       "quarterly_success": false,
       "annual_result": "No usable annual SEC XBRL metrics",
@@ -137,18 +115,7 @@
       "filing_diagnostic_status": "ok"
     },
     {
-      "ticker": "TNGX",
-      "annual_success": true,
-      "quarterly_success": true,
-      "annual_result": "OK",
-      "quarterly_result": "OK",
-      "reason_class": "other_or_unclassified",
-      "filing_type_class": "supported_metrics_found",
-      "recent_sec_form": "",
-      "filing_diagnostic_status": "not_needed"
-    },
-    {
-      "ticker": "TU",
+      "ticker": "ASC",
       "annual_success": false,
       "quarterly_success": false,
       "annual_result": "No usable annual SEC XBRL metrics",
@@ -159,7 +126,7 @@
       "filing_diagnostic_status": "ok"
     },
     {
-      "ticker": "VIK",
+      "ticker": "ALC",
       "annual_success": false,
       "quarterly_success": false,
       "annual_result": "No usable annual SEC XBRL metrics",
@@ -170,7 +137,7 @@
       "filing_diagnostic_status": "ok"
     },
     {
-      "ticker": "VOR",
+      "ticker": "CMS",
       "annual_success": true,
       "quarterly_success": true,
       "annual_result": "OK",
@@ -181,7 +148,7 @@
       "filing_diagnostic_status": "not_needed"
     },
     {
-      "ticker": "ZGN",
+      "ticker": "CNI",
       "annual_success": false,
       "quarterly_success": false,
       "annual_result": "No usable annual SEC XBRL metrics",
@@ -192,7 +159,18 @@
       "filing_diagnostic_status": "ok"
     },
     {
-      "ticker": "SAP",
+      "ticker": "CP",
+      "annual_success": false,
+      "quarterly_success": false,
+      "annual_result": "No usable annual SEC XBRL metrics",
+      "quarterly_result": "No usable quarterly 10-Q SEC XBRL metrics",
+      "reason_class": "sec_facts_no_supported_metrics",
+      "filing_type_class": "domestic_form_observed_but_metrics_missing",
+      "recent_sec_form": "10-Q",
+      "filing_diagnostic_status": "ok"
+    },
+    {
+      "ticker": "BP",
       "annual_success": false,
       "quarterly_success": false,
       "annual_result": "No usable annual SEC XBRL metrics",
@@ -203,7 +181,7 @@
       "filing_diagnostic_status": "ok"
     },
     {
-      "ticker": "XP",
+      "ticker": "CNQ",
       "annual_success": false,
       "quarterly_success": false,
       "annual_result": "No usable annual SEC XBRL metrics",
@@ -214,29 +192,7 @@
       "filing_diagnostic_status": "ok"
     },
     {
-      "ticker": "SLAB",
-      "annual_success": true,
-      "quarterly_success": true,
-      "annual_result": "OK",
-      "quarterly_result": "OK",
-      "reason_class": "other_or_unclassified",
-      "filing_type_class": "supported_metrics_found",
-      "recent_sec_form": "",
-      "filing_diagnostic_status": "not_needed"
-    },
-    {
-      "ticker": "SLGN",
-      "annual_success": true,
-      "quarterly_success": true,
-      "annual_result": "OK",
-      "quarterly_result": "OK",
-      "reason_class": "other_or_unclassified",
-      "filing_type_class": "supported_metrics_found",
-      "recent_sec_form": "",
-      "filing_diagnostic_status": "not_needed"
-    },
-    {
-      "ticker": "STNG",
+      "ticker": "CVE",
       "annual_success": false,
       "quarterly_success": false,
       "annual_result": "No usable annual SEC XBRL metrics",
@@ -247,18 +203,7 @@
       "filing_diagnostic_status": "ok"
     },
     {
-      "ticker": "SYK",
-      "annual_success": true,
-      "quarterly_success": true,
-      "annual_result": "OK",
-      "quarterly_result": "OK",
-      "reason_class": "other_or_unclassified",
-      "filing_type_class": "supported_metrics_found",
-      "recent_sec_form": "",
-      "filing_diagnostic_status": "not_needed"
-    },
-    {
-      "ticker": "TAC",
+      "ticker": "BNS",
       "annual_success": false,
       "quarterly_success": false,
       "annual_result": "No usable annual SEC XBRL metrics",
@@ -269,18 +214,7 @@
       "filing_diagnostic_status": "ok"
     },
     {
-      "ticker": "TKO",
-      "annual_success": true,
-      "quarterly_success": true,
-      "annual_result": "OK",
-      "quarterly_result": "OK",
-      "reason_class": "other_or_unclassified",
-      "filing_type_class": "supported_metrics_found",
-      "recent_sec_form": "",
-      "filing_diagnostic_status": "not_needed"
-    },
-    {
-      "ticker": "TNK",
+      "ticker": "AZN",
       "annual_success": false,
       "quarterly_success": false,
       "annual_result": "No usable annual SEC XBRL metrics",
@@ -291,7 +225,7 @@
       "filing_diagnostic_status": "ok"
     },
     {
-      "ticker": "UDR",
+      "ticker": "BRCB",
       "annual_success": true,
       "quarterly_success": true,
       "annual_result": "OK",
@@ -302,40 +236,7 @@
       "filing_diagnostic_status": "not_needed"
     },
     {
-      "ticker": "VMRK",
-      "annual_success": true,
-      "quarterly_success": true,
-      "annual_result": "OK",
-      "quarterly_result": "OK",
-      "reason_class": "other_or_unclassified",
-      "filing_type_class": "supported_metrics_found",
-      "recent_sec_form": "",
-      "filing_diagnostic_status": "not_needed"
-    },
-    {
-      "ticker": "WD",
-      "annual_success": true,
-      "quarterly_success": true,
-      "annual_result": "OK",
-      "quarterly_result": "OK",
-      "reason_class": "other_or_unclassified",
-      "filing_type_class": "supported_metrics_found",
-      "recent_sec_form": "",
-      "filing_diagnostic_status": "not_needed"
-    },
-    {
-      "ticker": "WEST",
-      "annual_success": true,
-      "quarterly_success": true,
-      "annual_result": "OK",
-      "quarterly_result": "OK",
-      "reason_class": "other_or_unclassified",
-      "filing_type_class": "supported_metrics_found",
-      "recent_sec_form": "",
-      "filing_diagnostic_status": "not_needed"
-    },
-    {
-      "ticker": "VET",
+      "ticker": "CAE",
       "annual_success": false,
       "quarterly_success": false,
       "annual_result": "No usable annual SEC XBRL metrics",
@@ -346,7 +247,29 @@
       "filing_diagnostic_status": "ok"
     },
     {
-      "ticker": "AEG",
+      "ticker": "CSGP",
+      "annual_success": true,
+      "quarterly_success": true,
+      "annual_result": "OK",
+      "quarterly_result": "OK",
+      "reason_class": "other_or_unclassified",
+      "filing_type_class": "supported_metrics_found",
+      "recent_sec_form": "",
+      "filing_diagnostic_status": "not_needed"
+    },
+    {
+      "ticker": "COGT",
+      "annual_success": true,
+      "quarterly_success": true,
+      "annual_result": "OK",
+      "quarterly_result": "OK",
+      "reason_class": "other_or_unclassified",
+      "filing_type_class": "supported_metrics_found",
+      "recent_sec_form": "",
+      "filing_diagnostic_status": "not_needed"
+    },
+    {
+      "ticker": "AKAN",
       "annual_success": false,
       "quarterly_success": false,
       "annual_result": "No usable annual SEC XBRL metrics",
@@ -357,7 +280,18 @@
       "filing_diagnostic_status": "ok"
     },
     {
-      "ticker": "AEHL",
+      "ticker": "AYA",
+      "annual_success": false,
+      "quarterly_success": false,
+      "annual_result": "HTTPError: HTTP Error 404: Not Found",
+      "quarterly_result": "HTTPError: HTTP Error 404: Not Found",
+      "reason_class": "provider_request_error",
+      "filing_type_class": "foreign_issuer_form_observed",
+      "recent_sec_form": "6-K/A",
+      "filing_diagnostic_status": "ok"
+    },
+    {
+      "ticker": "BBVA",
       "annual_success": false,
       "quarterly_success": false,
       "annual_result": "No usable annual SEC XBRL metrics",
@@ -368,7 +302,7 @@
       "filing_diagnostic_status": "ok"
     },
     {
-      "ticker": "MATV",
+      "ticker": "BFH",
       "annual_success": true,
       "quarterly_success": true,
       "annual_result": "OK",
@@ -379,18 +313,18 @@
       "filing_diagnostic_status": "not_needed"
     },
     {
-      "ticker": "META",
-      "annual_success": true,
-      "quarterly_success": true,
-      "annual_result": "OK",
-      "quarterly_result": "OK",
-      "reason_class": "other_or_unclassified",
-      "filing_type_class": "supported_metrics_found",
+      "ticker": "BTZ",
+      "annual_success": false,
+      "quarterly_success": false,
+      "annual_result": "HTTPError: HTTP Error 404: Not Found",
+      "quarterly_result": "HTTPError: HTTP Error 404: Not Found",
+      "reason_class": "provider_request_error",
+      "filing_type_class": "other_or_no_recent_supported_form",
       "recent_sec_form": "",
-      "filing_diagnostic_status": "not_needed"
+      "filing_diagnostic_status": "ok"
     },
     {
-      "ticker": "MFC",
+      "ticker": "BUD",
       "annual_success": false,
       "quarterly_success": false,
       "annual_result": "No usable annual SEC XBRL metrics",
@@ -401,7 +335,18 @@
       "filing_diagnostic_status": "ok"
     },
     {
-      "ticker": "MGA",
+      "ticker": "BUSE",
+      "annual_success": true,
+      "quarterly_success": true,
+      "annual_result": "OK",
+      "quarterly_result": "OK",
+      "reason_class": "other_or_unclassified",
+      "filing_type_class": "supported_metrics_found",
+      "recent_sec_form": "",
+      "filing_diagnostic_status": "not_needed"
+    },
+    {
+      "ticker": "BWLP",
       "annual_success": false,
       "quarterly_success": false,
       "annual_result": "No usable annual SEC XBRL metrics",
@@ -412,7 +357,7 @@
       "filing_diagnostic_status": "ok"
     },
     {
-      "ticker": "MLKN",
+      "ticker": "BX",
       "annual_success": true,
       "quarterly_success": true,
       "annual_result": "OK",
@@ -423,7 +368,7 @@
       "filing_diagnostic_status": "not_needed"
     },
     {
-      "ticker": "MMYT",
+      "ticker": "BZ",
       "annual_success": false,
       "quarterly_success": false,
       "annual_result": "No usable annual SEC XBRL metrics",
@@ -434,7 +379,18 @@
       "filing_diagnostic_status": "ok"
     },
     {
-      "ticker": "MRX",
+      "ticker": "CBRE",
+      "annual_success": true,
+      "quarterly_success": true,
+      "annual_result": "OK",
+      "quarterly_result": "OK",
+      "reason_class": "other_or_unclassified",
+      "filing_type_class": "supported_metrics_found",
+      "recent_sec_form": "",
+      "filing_diagnostic_status": "not_needed"
+    },
+    {
+      "ticker": "CGAU",
       "annual_success": false,
       "quarterly_success": false,
       "annual_result": "No usable annual SEC XBRL metrics",
@@ -445,29 +401,7 @@
       "filing_diagnostic_status": "ok"
     },
     {
-      "ticker": "MTG",
-      "annual_success": true,
-      "quarterly_success": true,
-      "annual_result": "OK",
-      "quarterly_result": "OK",
-      "reason_class": "other_or_unclassified",
-      "filing_type_class": "supported_metrics_found",
-      "recent_sec_form": "",
-      "filing_diagnostic_status": "not_needed"
-    },
-    {
-      "ticker": "O",
-      "annual_success": true,
-      "quarterly_success": true,
-      "annual_result": "OK",
-      "quarterly_result": "OK",
-      "reason_class": "other_or_unclassified",
-      "filing_type_class": "supported_metrics_found",
-      "recent_sec_form": "",
-      "filing_diagnostic_status": "not_needed"
-    },
-    {
-      "ticker": "ONON",
+      "ticker": "CMBT",
       "annual_success": false,
       "quarterly_success": false,
       "annual_result": "No usable annual SEC XBRL metrics",
@@ -478,7 +412,7 @@
       "filing_diagnostic_status": "ok"
     },
     {
-      "ticker": "ORI",
+      "ticker": "CMCSA",
       "annual_success": true,
       "quarterly_success": true,
       "annual_result": "OK",
@@ -489,7 +423,7 @@
       "filing_diagnostic_status": "not_needed"
     },
     {
-      "ticker": "PATK",
+      "ticker": "ROL",
       "annual_success": true,
       "quarterly_success": true,
       "annual_result": "OK",
@@ -500,7 +434,40 @@
       "filing_diagnostic_status": "not_needed"
     },
     {
-      "ticker": "PBI",
+      "ticker": "SB",
+      "annual_success": false,
+      "quarterly_success": false,
+      "annual_result": "No usable annual SEC XBRL metrics",
+      "quarterly_result": "No usable quarterly 10-Q SEC XBRL metrics",
+      "reason_class": "sec_facts_no_supported_metrics",
+      "filing_type_class": "foreign_issuer_form_observed",
+      "recent_sec_form": "6-K",
+      "filing_diagnostic_status": "ok"
+    },
+    {
+      "ticker": "SBLK",
+      "annual_success": false,
+      "quarterly_success": false,
+      "annual_result": "No usable annual SEC XBRL metrics",
+      "quarterly_result": "No usable quarterly 10-Q SEC XBRL metrics",
+      "reason_class": "sec_facts_no_supported_metrics",
+      "filing_type_class": "foreign_issuer_form_observed",
+      "recent_sec_form": "6-K",
+      "filing_diagnostic_status": "ok"
+    },
+    {
+      "ticker": "SMWB",
+      "annual_success": false,
+      "quarterly_success": false,
+      "annual_result": "No usable annual SEC XBRL metrics",
+      "quarterly_result": "No usable quarterly 10-Q SEC XBRL metrics",
+      "reason_class": "sec_facts_no_supported_metrics",
+      "filing_type_class": "foreign_issuer_form_observed",
+      "recent_sec_form": "6-K",
+      "filing_diagnostic_status": "ok"
+    },
+    {
+      "ticker": "SOLS",
       "annual_success": true,
       "quarterly_success": true,
       "annual_result": "OK",
@@ -511,7 +478,18 @@
       "filing_diagnostic_status": "not_needed"
     },
     {
-      "ticker": "PEBO",
+      "ticker": "SOPH",
+      "annual_success": false,
+      "quarterly_success": false,
+      "annual_result": "No usable annual SEC XBRL metrics",
+      "quarterly_result": "No usable quarterly 10-Q SEC XBRL metrics",
+      "reason_class": "sec_facts_no_supported_metrics",
+      "filing_type_class": "foreign_issuer_form_observed",
+      "recent_sec_form": "6-K",
+      "filing_diagnostic_status": "ok"
+    },
+    {
+      "ticker": "SRRK",
       "annual_success": true,
       "quarterly_success": true,
       "annual_result": "OK",
@@ -522,7 +500,7 @@
       "filing_diagnostic_status": "not_needed"
     },
     {
-      "ticker": "PRAX",
+      "ticker": "SRTA",
       "annual_success": true,
       "quarterly_success": true,
       "annual_result": "OK",
@@ -533,7 +511,7 @@
       "filing_diagnostic_status": "not_needed"
     },
     {
-      "ticker": "PRKS",
+      "ticker": "STEP",
       "annual_success": true,
       "quarterly_success": true,
       "annual_result": "OK",
@@ -544,7 +522,18 @@
       "filing_diagnostic_status": "not_needed"
     },
     {
-      "ticker": "PXLW",
+      "ticker": "STFS",
+      "annual_success": false,
+      "quarterly_success": false,
+      "annual_result": "No usable annual SEC XBRL metrics",
+      "quarterly_result": "No usable quarterly 10-Q SEC XBRL metrics",
+      "reason_class": "sec_facts_no_supported_metrics",
+      "filing_type_class": "foreign_issuer_form_observed",
+      "recent_sec_form": "20-F/A",
+      "filing_diagnostic_status": "ok"
+    },
+    {
+      "ticker": "STT",
       "annual_success": true,
       "quarterly_success": true,
       "annual_result": "OK",
@@ -555,7 +544,18 @@
       "filing_diagnostic_status": "not_needed"
     },
     {
-      "ticker": "RCI",
+      "ticker": "SXT",
+      "annual_success": true,
+      "quarterly_success": true,
+      "annual_result": "OK",
+      "quarterly_result": "OK",
+      "reason_class": "other_or_unclassified",
+      "filing_type_class": "supported_metrics_found",
+      "recent_sec_form": "",
+      "filing_diagnostic_status": "not_needed"
+    },
+    {
+      "ticker": "TD",
       "annual_success": false,
       "quarterly_success": false,
       "annual_result": "No usable annual SEC XBRL metrics",
@@ -566,59 +566,77 @@
       "filing_diagnostic_status": "ok"
     }
   ],
-  "filing_type_diagnostics_count": 24,
+  "filing_type_diagnostics_count": 32,
   "filing_type_counts": {
-    "foreign_issuer_form_observed": 24
+    "foreign_issuer_form_observed": 30,
+    "domestic_form_observed_but_metrics_missing": 1,
+    "other_or_no_recent_supported_form": 1
   },
   "failures": {
-    "SPOT": "No usable annual SEC XBRL metrics",
-    "SPOT (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
-    "TRI": "No usable annual SEC XBRL metrics",
-    "TRI (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
-    "ZIM": "No usable annual SEC XBRL metrics",
-    "ZIM (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
-    "TRMD": "No usable annual SEC XBRL metrics",
-    "TRMD (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
-    "TBBB": "No usable annual SEC XBRL metrics",
-    "TBBB (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
-    "SU": "No usable annual SEC XBRL metrics",
-    "SU (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
-    "SNN": "No usable annual SEC XBRL metrics",
-    "SNN (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
-    "TU": "No usable annual SEC XBRL metrics",
-    "TU (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
-    "VIK": "No usable annual SEC XBRL metrics",
-    "VIK (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
-    "ZGN": "No usable annual SEC XBRL metrics",
-    "ZGN (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
-    "SAP": "No usable annual SEC XBRL metrics",
-    "SAP (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
-    "XP": "No usable annual SEC XBRL metrics",
-    "XP (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
-    "STNG": "No usable annual SEC XBRL metrics",
-    "STNG (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
-    "TAC": "No usable annual SEC XBRL metrics",
-    "TAC (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
-    "TNK": "No usable annual SEC XBRL metrics",
-    "TNK (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
-    "VET": "No usable annual SEC XBRL metrics",
-    "VET (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
-    "AEG": "No usable annual SEC XBRL metrics",
-    "AEG (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
-    "AEHL": "No usable annual SEC XBRL metrics",
-    "AEHL (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
-    "MFC": "No usable annual SEC XBRL metrics",
-    "MFC (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
-    "MGA": "No usable annual SEC XBRL metrics",
-    "MGA (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
-    "MMYT": "No usable annual SEC XBRL metrics",
-    "MMYT (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
-    "MRX": "No usable annual SEC XBRL metrics",
-    "MRX (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
-    "ONON": "No usable annual SEC XBRL metrics",
-    "ONON (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
-    "RCI": "No usable annual SEC XBRL metrics",
-    "RCI (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics"
+    "ASND": "No usable annual SEC XBRL metrics",
+    "ASND (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
+    "BIP": "No usable annual SEC XBRL metrics",
+    "BIP (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
+    "CCEP": "No usable annual SEC XBRL metrics",
+    "CCEP (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
+    "CHKP": "No usable annual SEC XBRL metrics",
+    "CHKP (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
+    "AER": "No usable annual SEC XBRL metrics",
+    "AER (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
+    "ASTL": "No usable annual SEC XBRL metrics",
+    "ASTL (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
+    "BTI": "No usable annual SEC XBRL metrics",
+    "BTI (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
+    "ASC": "No usable annual SEC XBRL metrics",
+    "ASC (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
+    "ALC": "No usable annual SEC XBRL metrics",
+    "ALC (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
+    "CNI": "No usable annual SEC XBRL metrics",
+    "CNI (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
+    "CP": "No usable annual SEC XBRL metrics",
+    "CP (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
+    "BP": "No usable annual SEC XBRL metrics",
+    "BP (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
+    "CNQ": "No usable annual SEC XBRL metrics",
+    "CNQ (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
+    "CVE": "No usable annual SEC XBRL metrics",
+    "CVE (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
+    "BNS": "No usable annual SEC XBRL metrics",
+    "BNS (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
+    "AZN": "No usable annual SEC XBRL metrics",
+    "AZN (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
+    "CAE": "No usable annual SEC XBRL metrics",
+    "CAE (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
+    "AKAN": "No usable annual SEC XBRL metrics",
+    "AKAN (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
+    "AYA": "HTTPError: HTTP Error 404: Not Found",
+    "AYA (quarterly)": "HTTPError: HTTP Error 404: Not Found",
+    "BBVA": "No usable annual SEC XBRL metrics",
+    "BBVA (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
+    "BTZ": "HTTPError: HTTP Error 404: Not Found",
+    "BTZ (quarterly)": "HTTPError: HTTP Error 404: Not Found",
+    "BUD": "No usable annual SEC XBRL metrics",
+    "BUD (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
+    "BWLP": "No usable annual SEC XBRL metrics",
+    "BWLP (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
+    "BZ": "No usable annual SEC XBRL metrics",
+    "BZ (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
+    "CGAU": "No usable annual SEC XBRL metrics",
+    "CGAU (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
+    "CMBT": "No usable annual SEC XBRL metrics",
+    "CMBT (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
+    "SB": "No usable annual SEC XBRL metrics",
+    "SB (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
+    "SBLK": "No usable annual SEC XBRL metrics",
+    "SBLK (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
+    "SMWB": "No usable annual SEC XBRL metrics",
+    "SMWB (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
+    "SOPH": "No usable annual SEC XBRL metrics",
+    "SOPH (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
+    "STFS": "No usable annual SEC XBRL metrics",
+    "STFS (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics",
+    "TD": "No usable annual SEC XBRL metrics",
+    "TD (quarterly)": "No usable quarterly 10-Q SEC XBRL metrics"
   },
   "note": "V5.1 research-queue priority using existing technical scores (not an investment signal). V5.0 SEC filing-type diagnostic on no-data lookups; 50-candidate benchmark. Missing tags and missing SEC listing do not mean weak fundamentals. SEC retrieval timestamps are not filing dates; cached XBRL data are not point-in-time backtest data."
 }

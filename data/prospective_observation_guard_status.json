@@ -1,5 +1,5 @@
 {
-  "run_utc": "2026-11-27T05:17:53.413056+00:00",
+  "run_utc": "2026-11-28T04:55:38.426671+00:00",
   "version": "6.5.1",
   "policy": "PRIOR_COMPLETED_DAY_ONLY_AND_QUARANTINE",
   "blocked_tickers": [
@@ -34,10 +34,10 @@
   "spy_benchmark_blocked": true,
   "deferred_counts": {
     "unconfirmed_or_same_day": 0,
-    "unresolved_ticker": 198,
-    "no_completed_due_price": 240
+    "unresolved_ticker": 206,
+    "no_completed_due_price": 433
   },
   "historical_outcomes_rewritten": false,
-  "new_price_observations": 3,
-  "existing_outcomes_preserved": 1596
+  "new_price_observations": 180,
+  "existing_outcomes_preserved": 1599
 }
