@@ -1,8 +1,8 @@
 {
   "version": "6.0",
-  "run_utc": "2026-12-01T12:04:12.719369+00:00",
+  "run_utc": "2026-12-02T18:29:48.871944+00:00",
   "integrity_status": "PASS",
-  "snapshot_count": 2863,
+  "snapshot_count": 3024,
   "validated_outcome_count": 1979,
   "one_per_ticker_horizon_count": 378,
   "excluded_repeated_ticker_observations": 1601,

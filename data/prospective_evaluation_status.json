@@ -1,35 +1,35 @@
 {
-  "run_utc": "2026-12-01T12:04:11.677405+00:00",
+  "run_utc": "2026-12-02T18:29:47.792867+00:00",
   "evaluation_version": "5.8",
-  "snapshot_count": 2863,
+  "snapshot_count": 3024,
   "outcome_count": 1979,
   "spy_ledger_entries": 17,
   "integrity_status": "PASS",
   "snapshot_comparability_groups": {
-    "partial_components_not_directly_comparable": 2242,
-    "complete_four_components": 621
+    "partial_components_not_directly_comparable": 2364,
+    "complete_four_components": 660
   },
   "spy_baseline_present": 2615,
-  "spy_baseline_missing": 248,
+  "spy_baseline_missing": 409,
   "horizons": {
     "7": {
       "horizon_calendar_days": 7,
       "comparability_group": "all",
-      "snapshots": 2863,
-      "matured_eligible": 2094,
-      "pending_not_due": 769,
+      "snapshots": 3024,
+      "matured_eligible": 2190,
+      "pending_not_due": 834,
       "observed": 1674,
-      "matured_missing_observation": 420,
+      "matured_missing_observation": 516,
       "observations_with_spy": 0,
       "baseline_spy_present": 2615,
-      "completion_pct": 79.94
+      "completion_pct": 76.44
     },
     "30": {
       "horizon_calendar_days": 30,
       "comparability_group": "all",
-      "snapshots": 2863,
+      "snapshots": 3024,
       "matured_eligible": 989,
-      "pending_not_due": 1874,
+      "pending_not_due": 2035,
       "observed": 305,
       "matured_missing_observation": 684,
       "observations_with_spy": 0,
@@ -39,9 +39,9 @@
     "90": {
       "horizon_calendar_days": 90,
       "comparability_group": "all",
-      "snapshots": 2863,
+      "snapshots": 3024,
       "matured_eligible": 0,
-      "pending_not_due": 2863,
+      "pending_not_due": 3024,
       "observed": 0,
       "matured_missing_observation": 0,
       "observations_with_spy": 0,
