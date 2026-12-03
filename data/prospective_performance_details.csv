@@ -1978,3 +1978,10 @@ IFF,2026-11-18,7,partial_components_not_directly_comparable,57.8,bottom_quartile
 IQV,2026-11-18,7,partial_components_not_directly_comparable,55.8,bottom_quartile,2026-11-16,2026-11-30,-3.79255,unavailable,,,valid_observation
 IFF,2026-11-19,7,partial_components_not_directly_comparable,57.8,middle_half,2026-11-16,2026-11-30,5.83824,unavailable,,,valid_observation
 IQV,2026-11-19,7,partial_components_not_directly_comparable,55.8,middle_half,2026-11-16,2026-11-30,-3.79255,unavailable,,,valid_observation
+IT,2026-10-27,30,complete_four_components,59.8,middle_half,2026-10-26,2026-12-02,-19.67277,unavailable,,,valid_observation
+IT,2026-10-29,30,complete_four_components,59.8,middle_half,2026-10-26,2026-12-02,-19.67277,unavailable,,,valid_observation
+IT,2026-10-30,30,complete_four_components,59.8,middle_half,2026-10-29,2026-12-02,-14.74054,unavailable,,,valid_observation
+IT,2026-10-31,30,complete_four_components,59.8,middle_half,2026-10-30,2026-12-02,-18.88631,unavailable,,,valid_observation
+IT,2026-11-18,7,complete_four_components,59.8,middle_half,2026-11-16,2026-12-02,-1.03983,unavailable,,,valid_observation
+IT,2026-11-19,7,complete_four_components,59.8,bottom_quartile,2026-11-16,2026-12-02,-1.03983,unavailable,,,valid_observation
+IT,2026-11-25,7,complete_four_components,59.8,middle_half,2026-11-24,2026-12-02,3.0542,unavailable,,,valid_observation

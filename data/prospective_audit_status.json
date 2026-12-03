@@ -1,14 +1,14 @@
 {
-  "run_utc": "2026-12-02T18:29:42.617504+00:00",
+  "run_utc": "2026-12-03T22:19:08.828376+00:00",
   "audit_version": "5.6",
   "baseline_initialized_this_run": false,
   "integrity_status": "PASS",
   "integrity_violations": [],
   "ledger_details": {
     "snapshots": {
-      "rows": 3024,
-      "new_fingerprints": 161,
-      "previous_fingerprints": 2863,
+      "rows": 3094,
+      "new_fingerprints": 70,
+      "previous_fingerprints": 3024,
       "duplicate_keys": 0,
       "changed_prior_rows": 0,
       "missing_prior_rows": 0,
@@ -16,8 +16,8 @@
       "examples_missing": []
     },
     "outcomes": {
-      "rows": 1979,
-      "new_fingerprints": 0,
+      "rows": 1986,
+      "new_fingerprints": 7,
       "previous_fingerprints": 1979,
       "duplicate_keys": 0,
       "changed_prior_rows": 0,
@@ -36,19 +36,19 @@
       "examples_missing": []
     }
   },
-  "snapshot_count": 3024,
+  "snapshot_count": 3094,
   "snapshot_spy_baseline_present": 2615,
-  "snapshot_spy_baseline_missing": 409,
-  "spy_baseline_coverage_pct": 86.47,
+  "snapshot_spy_baseline_missing": 479,
+  "spy_baseline_coverage_pct": 84.52,
   "snapshot_invalid_prices": 0,
   "snapshot_invalid_dates": 0,
   "snapshot_future_or_out_of_order_dates": 0,
   "snapshot_stale_reference_price_gt_5_calendar_days": 0,
-  "outcome_count": 1979,
+  "outcome_count": 1986,
   "outcome_invalid_prices": 0,
   "outcome_premature_or_invalid_horizon": 0,
   "outcome_spy_matched_count": 0,
-  "outcome_spy_unmatched_count": 1979,
+  "outcome_spy_unmatched_count": 1986,
   "spy_entries": 17,
   "spy_invalid_rows": 0,
   "notes": "First manifest establishes integrity baseline only; it cannot verify unchanged historical data predating V5.6. No historical backfill or return claim. Benchmark price adjustments may differ from equity price adjustments."

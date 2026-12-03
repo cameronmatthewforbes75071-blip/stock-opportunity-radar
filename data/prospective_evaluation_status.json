@@ -1,47 +1,47 @@
 {
-  "run_utc": "2026-12-02T18:29:47.792867+00:00",
+  "run_utc": "2026-12-03T22:19:13.338878+00:00",
   "evaluation_version": "5.8",
-  "snapshot_count": 3024,
-  "outcome_count": 1979,
+  "snapshot_count": 3094,
+  "outcome_count": 1986,
   "spy_ledger_entries": 17,
   "integrity_status": "PASS",
   "snapshot_comparability_groups": {
-    "partial_components_not_directly_comparable": 2364,
-    "complete_four_components": 660
+    "partial_components_not_directly_comparable": 2414,
+    "complete_four_components": 680
   },
   "spy_baseline_present": 2615,
-  "spy_baseline_missing": 409,
+  "spy_baseline_missing": 479,
   "horizons": {
     "7": {
       "horizon_calendar_days": 7,
       "comparability_group": "all",
-      "snapshots": 3024,
-      "matured_eligible": 2190,
-      "pending_not_due": 834,
-      "observed": 1674,
-      "matured_missing_observation": 516,
+      "snapshots": 3094,
+      "matured_eligible": 2310,
+      "pending_not_due": 784,
+      "observed": 1677,
+      "matured_missing_observation": 633,
       "observations_with_spy": 0,
       "baseline_spy_present": 2615,
-      "completion_pct": 76.44
+      "completion_pct": 72.6
     },
     "30": {
       "horizon_calendar_days": 30,
       "comparability_group": "all",
-      "snapshots": 3024,
-      "matured_eligible": 989,
-      "pending_not_due": 2035,
-      "observed": 305,
-      "matured_missing_observation": 684,
+      "snapshots": 3094,
+      "matured_eligible": 1235,
+      "pending_not_due": 1859,
+      "observed": 309,
+      "matured_missing_observation": 926,
       "observations_with_spy": 0,
       "baseline_spy_present": 2615,
-      "completion_pct": 30.84
+      "completion_pct": 25.02
     },
     "90": {
       "horizon_calendar_days": 90,
       "comparability_group": "all",
-      "snapshots": 3024,
+      "snapshots": 3094,
       "matured_eligible": 0,
-      "pending_not_due": 3024,
+      "pending_not_due": 3094,
       "observed": 0,
       "matured_missing_observation": 0,
       "observations_with_spy": 0,

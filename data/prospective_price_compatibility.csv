@@ -1723,6 +1723,7 @@ equity,DDOG,2026-11-27,2026-11-23,169.02000427246094,UNVERIFIED,NO_LARGE_STEP_DE
 equity,DDOG,2026-11-28,2026-11-23,169.02000427246094,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-10,178.39999389648438,-5.25784190,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DDOG,2026-12-01,2026-11-30,170.86000061035156,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,169.02000427246094,1.08862637,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DDOG,2026-12-02,2026-11-30,170.86000061035156,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,169.02000427246094,1.08862637,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,DDOG,2026-12-03,2026-11-30,170.86000061035156,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,169.02000427246094,1.08862637,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DHR,2026-10-27,2026-10-26,233.3500061035156,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DHR,2026-10-29,2026-10-29,234.8999938964844,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,233.3500061035156,0.66423302,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DHR,2026-10-30,2026-10-29,234.8999938964844,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,233.3500061035156,0.66423302,Only recorded dates checked; no split/dividend feed or adjustment verification
@@ -1737,6 +1738,7 @@ equity,DHR,2026-11-27,2026-11-23,225.6600036621093,UNVERIFIED,SAME_DATE_PRICE_CO
 equity,DHR,2026-11-28,2026-11-23,225.6600036621093,UNVERIFIED,SAME_DATE_PRICE_CONFLICT,,,,"Conflicting recorded prices for the same ticker and price date; original rows preserved, price-step comparisons touching this date withheld"
 equity,DHR,2026-12-01,2026-11-30,228.97999572753903,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DHR,2026-12-02,2026-11-30,228.97999572753903,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,DHR,2026-12-03,2026-11-30,228.97999572753903,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DINO,2026-10-27,2026-10-26,125.5250015258789,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DINO,2026-10-29,2026-10-29,114.31999969482422,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,125.5250015258789,-8.92651001,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DINO,2026-10-30,2026-10-29,114.31999969482422,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,125.5250015258789,-8.92651001,Only recorded dates checked; no split/dividend feed or adjustment verification
@@ -1751,6 +1753,7 @@ equity,DINO,2026-11-27,2026-11-23,87.04000091552734,UNVERIFIED,NO_LARGE_STEP_DET
 equity,DINO,2026-11-28,2026-11-23,87.04000091552734,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-10,98.76000213623048,-11.86715367,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DINO,2026-12-01,2026-11-30,89.29000091552734,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,87.04000091552734,2.58501836,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DINO,2026-12-02,2026-11-30,89.29000091552734,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,87.04000091552734,2.58501836,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,DINO,2026-12-03,2026-11-30,89.29000091552734,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,87.04000091552734,2.58501836,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DIS,2026-10-27,2026-10-26,110.91000366210938,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DIS,2026-10-29,2026-10-29,110.51000213623048,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,110.91000366210938,-0.36065415,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DIS,2026-10-30,2026-10-29,110.51000213623048,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,110.91000366210938,-0.36065415,Only recorded dates checked; no split/dividend feed or adjustment verification
@@ -1765,6 +1768,7 @@ equity,DIS,2026-11-27,2026-11-23,120.2699966430664,UNVERIFIED,NO_LARGE_STEP_DETE
 equity,DIS,2026-11-28,2026-11-23,120.2699966430664,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-10,119.20999908447266,0.88918511,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DIS,2026-12-01,2026-11-30,128.58999633789062,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,120.2699966430664,6.91776829,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DIS,2026-12-02,2026-11-30,128.58999633789062,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,120.2699966430664,6.91776829,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,DIS,2026-12-03,2026-11-30,128.58999633789062,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,120.2699966430664,6.91776829,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DK,2026-10-27,2026-10-26,79.80999755859375,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DK,2026-10-29,2026-10-29,71.30999755859375,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,79.80999755859375,-10.65029478,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DK,2026-10-30,2026-10-29,71.30999755859375,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,79.80999755859375,-10.65029478,Only recorded dates checked; no split/dividend feed or adjustment verification
@@ -1779,6 +1783,7 @@ equity,DK,2026-11-27,2026-11-23,57.88999938964844,UNVERIFIED,NO_LARGE_STEP_DETEC
 equity,DK,2026-11-28,2026-11-23,57.88999938964844,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-10,62.63999938964844,-7.58301412,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DK,2026-12-01,2026-11-30,54.13999938964844,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,57.88999938964844,-6.47780280,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DK,2026-12-02,2026-11-30,54.13999938964844,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,57.88999938964844,-6.47780280,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,DK,2026-12-03,2026-11-30,54.13999938964844,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,57.88999938964844,-6.47780280,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DLB,2026-10-27,2026-10-26,62.06499862670898,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DLB,2026-10-29,2026-10-29,61.68999862670898,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,62.06499862670898,-0.60420528,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DLB,2026-10-30,2026-10-29,61.68999862670898,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,62.06499862670898,-0.60420528,Only recorded dates checked; no split/dividend feed or adjustment verification
@@ -1793,6 +1798,7 @@ equity,DLB,2026-11-27,2026-11-23,56.5,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-
 equity,DLB,2026-11-28,2026-11-23,56.5,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-10,64.66999816894531,-12.63336694,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DLB,2026-12-01,2026-11-30,57.54999923706055,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,56.5,1.85840573,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DLB,2026-12-02,2026-11-30,57.54999923706055,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,56.5,1.85840573,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,DLB,2026-12-03,2026-11-30,57.54999923706055,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,56.5,1.85840573,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DNOW,2026-10-27,2026-10-26,16.155000686645508,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DNOW,2026-10-29,2026-10-29,16.559999465942383,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,16.155000686645508,2.50695613,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DNOW,2026-10-30,2026-10-29,16.559999465942383,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,16.155000686645508,2.50695613,Only recorded dates checked; no split/dividend feed or adjustment verification
@@ -1807,6 +1813,7 @@ equity,DNOW,2026-11-27,2026-11-23,13.270000457763672,UNVERIFIED,NO_LARGE_STEP_DE
 equity,DNOW,2026-11-28,2026-11-23,13.270000457763672,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-10,13.729999542236328,-3.35032119,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DNOW,2026-12-01,2026-11-30,13.539999961853027,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,13.270000457763672,2.03466085,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DNOW,2026-12-02,2026-11-30,13.539999961853027,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,13.270000457763672,2.03466085,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,DNOW,2026-12-03,2026-11-30,13.539999961853027,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,13.270000457763672,2.03466085,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DOCS,2026-10-27,2026-10-26,33.51499938964844,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DOCS,2026-10-29,2026-10-29,34.02000045776367,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,33.51499938964844,1.50679122,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DOCS,2026-10-30,2026-10-29,34.02000045776367,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,33.51499938964844,1.50679122,Only recorded dates checked; no split/dividend feed or adjustment verification
@@ -1821,6 +1828,7 @@ equity,DOCS,2026-11-27,2026-11-23,29.709999084472656,UNVERIFIED,NO_LARGE_STEP_DE
 equity,DOCS,2026-11-28,2026-11-23,29.709999084472656,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-10,32.41999816894531,-8.35903528,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DOCS,2026-12-01,2026-11-30,28.940000534057617,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,29.709999084472656,-2.59171516,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DOCS,2026-12-02,2026-11-30,28.940000534057617,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,29.709999084472656,-2.59171516,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,DOCS,2026-12-03,2026-11-30,28.940000534057617,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,29.709999084472656,-2.59171516,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DOCU,2026-10-27,2026-10-26,84.80599975585938,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DOCU,2026-10-29,2026-10-29,80.9000015258789,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,84.80599975585938,-4.60580412,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DOCU,2026-10-30,2026-10-29,80.9000015258789,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,84.80599975585938,-4.60580412,Only recorded dates checked; no split/dividend feed or adjustment verification
@@ -1835,6 +1843,7 @@ equity,DOCU,2026-11-27,2026-11-23,77.04000091552734,UNVERIFIED,NO_LARGE_STEP_DET
 equity,DOCU,2026-11-28,2026-11-23,77.04000091552734,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-10,77.66000366210938,-0.79835529,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DOCU,2026-12-01,2026-11-30,77.3499984741211,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,77.04000091552734,0.40238520,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DOCU,2026-12-02,2026-11-30,77.3499984741211,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,77.04000091552734,0.40238520,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,DOCU,2026-12-03,2026-11-30,77.3499984741211,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,77.04000091552734,0.40238520,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DRH,2026-10-27,2026-10-26,14.042499542236328,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DRH,2026-10-29,2026-10-29,14.390000343322754,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,14.042499542236328,2.47463637,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DRH,2026-10-30,2026-10-29,14.390000343322754,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,14.042499542236328,2.47463637,Only recorded dates checked; no split/dividend feed or adjustment verification
@@ -1849,6 +1858,7 @@ equity,DRH,2026-11-27,2026-11-23,14.369999885559082,UNVERIFIED,NO_LARGE_STEP_DET
 equity,DRH,2026-11-28,2026-11-23,14.369999885559082,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-10,14.699999809265137,-2.24489747,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DRH,2026-12-01,2026-11-30,14.229999542236328,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,14.369999885559082,-0.97425431,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DRH,2026-12-02,2026-11-30,14.229999542236328,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,14.369999885559082,-0.97425431,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,DRH,2026-12-03,2026-11-30,14.229999542236328,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,14.369999885559082,-0.97425431,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DT,2026-10-27,2026-10-26,65.44000244140625,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DT,2026-10-29,2026-10-29,61.16999816894531,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,65.44000244140625,-6.52506741,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DT,2026-10-30,2026-10-29,61.16999816894531,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,65.44000244140625,-6.52506741,Only recorded dates checked; no split/dividend feed or adjustment verification
@@ -1863,6 +1873,7 @@ equity,DT,2026-11-27,2026-11-23,46.18000030517578,UNVERIFIED,NO_LARGE_STEP_DETEC
 equity,DT,2026-11-28,2026-11-23,46.18000030517578,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-10,43.4900016784668,6.18532656,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DT,2026-12-01,2026-11-30,46.40999984741211,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,46.18000030517578,0.49805011,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DT,2026-12-02,2026-11-30,46.40999984741211,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,46.18000030517578,0.49805011,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,DT,2026-12-03,2026-11-30,46.40999984741211,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,46.18000030517578,0.49805011,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DV,2026-10-27,2026-10-26,13.55500030517578,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DV,2026-10-29,2026-10-29,13.574999809265137,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,13.55500030517578,0.14754337,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DV,2026-10-30,2026-10-29,13.574999809265137,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,13.55500030517578,0.14754337,Only recorded dates checked; no split/dividend feed or adjustment verification
@@ -1889,6 +1900,7 @@ equity,DVN,2026-11-27,2026-11-23,40.95000076293945,UNVERIFIED,NO_LARGE_STEP_DETE
 equity,DVN,2026-11-28,2026-11-23,40.95000076293945,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-10,43.40999984741211,-5.66689494,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DVN,2026-12-01,2026-11-30,43.93000030517578,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,40.95000076293945,7.27716602,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DVN,2026-12-02,2026-11-30,43.93000030517578,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,40.95000076293945,7.27716602,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,DVN,2026-12-03,2026-11-30,43.93000030517578,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,40.95000076293945,7.27716602,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DXC,2026-10-27,2026-10-26,16.229999542236328,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DXC,2026-10-29,2026-10-29,15.505000114440918,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,16.229999542236328,-4.46703295,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DXC,2026-10-30,2026-10-29,15.505000114440918,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,16.229999542236328,-4.46703295,Only recorded dates checked; no split/dividend feed or adjustment verification
@@ -1903,6 +1915,7 @@ equity,DXC,2026-11-27,2026-11-23,13.979999542236328,UNVERIFIED,NO_LARGE_STEP_DET
 equity,DXC,2026-11-28,2026-11-23,13.979999542236328,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-10,15.3100004196167,-8.68713809,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DXC,2026-12-01,2026-11-30,14.989999771118164,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,13.979999542236328,7.22460845,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,DXC,2026-12-02,2026-11-30,14.989999771118164,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,13.979999542236328,7.22460845,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,DXC,2026-12-03,2026-11-30,14.989999771118164,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,13.979999542236328,7.22460845,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,EFOR,2026-10-27,2026-10-26,42.5099983215332,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,EFOR,2026-10-29,2026-10-29,35.6150016784668,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,42.5099983215332,-16.21970575,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,EFOR,2026-10-30,2026-10-29,35.6150016784668,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,42.5099983215332,-16.21970575,Only recorded dates checked; no split/dividend feed or adjustment verification
@@ -1917,6 +1930,7 @@ equity,EFOR,2026-11-27,2026-11-23,32.5,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11
 equity,EFOR,2026-11-28,2026-11-23,32.5,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-10,35.959999084472656,-9.62179970,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,EFOR,2026-12-01,2026-11-30,33.72999954223633,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,32.5,3.78461398,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,EFOR,2026-12-02,2026-11-30,33.72999954223633,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,32.5,3.78461398,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,EFOR,2026-12-03,2026-11-30,33.72999954223633,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,32.5,3.78461398,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,EGY,2026-10-27,2026-10-26,6.489999771118164,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,EGY,2026-10-29,2026-10-29,6.394999980926514,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,6.489999771118164,-1.46378727,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,EGY,2026-10-30,2026-10-29,6.394999980926514,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,6.489999771118164,-1.46378727,Only recorded dates checked; no split/dividend feed or adjustment verification
@@ -1938,6 +1952,7 @@ equity,EHC,2026-11-27,2026-11-23,134.1699981689453,UNVERIFIED,NO_LARGE_STEP_DETE
 equity,EHC,2026-11-28,2026-11-23,134.1699981689453,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-10,142.50999450683594,-5.85221855,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,EHC,2026-12-01,2026-11-30,136.61000061035156,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,134.1699981689453,1.81859020,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,EHC,2026-12-02,2026-11-30,136.61000061035156,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,134.1699981689453,1.81859020,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,EHC,2026-12-03,2026-11-30,136.61000061035156,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,134.1699981689453,1.81859020,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,ELF,2026-10-27,2026-10-26,114.08000183105467,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,ELF,2026-10-29,2026-10-29,114.72000122070312,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,114.08000183105467,0.56100927,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,ELF,2026-10-30,2026-10-29,114.72000122070312,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,114.08000183105467,0.56100927,Only recorded dates checked; no split/dividend feed or adjustment verification
@@ -1952,6 +1967,7 @@ equity,ELF,2026-11-27,2026-11-23,107.68000030517578,UNVERIFIED,NO_LARGE_STEP_DET
 equity,ELF,2026-11-28,2026-11-23,107.68000030517578,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-10,118.51000213623048,-9.13847071,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,ELF,2026-12-01,2026-11-30,115.72000122070312,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,107.68000030517578,7.46656844,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,ELF,2026-12-02,2026-11-30,115.72000122070312,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,107.68000030517578,7.46656844,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,ELF,2026-12-03,2026-11-30,115.72000122070312,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,107.68000030517578,7.46656844,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,ELV,2026-10-27,2026-10-26,430.8500061035156,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,ELV,2026-10-29,2026-10-29,418.7099914550781,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,430.8500061035156,-2.81768933,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,ELV,2026-10-30,2026-10-29,418.7099914550781,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,430.8500061035156,-2.81768933,Only recorded dates checked; no split/dividend feed or adjustment verification
@@ -1966,6 +1982,7 @@ equity,ELV,2026-11-27,2026-11-23,379.5499877929688,UNVERIFIED,NO_LARGE_STEP_DETE
 equity,ELV,2026-11-28,2026-11-23,379.5499877929688,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-10,429.6499938964844,-11.66065561,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,ELV,2026-12-01,2026-11-30,390.3399963378906,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,379.5499877929688,2.84284255,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,ELV,2026-12-02,2026-11-30,390.3399963378906,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,379.5499877929688,2.84284255,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,ELV,2026-12-03,2026-11-30,390.3399963378906,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,379.5499877929688,2.84284255,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,EMR,2026-10-27,2026-10-26,162.80999755859375,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,EMR,2026-10-29,2026-10-29,169.25999450683594,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,162.80999755859375,3.96167130,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,EMR,2026-10-30,2026-10-29,169.25999450683594,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,162.80999755859375,3.96167130,Only recorded dates checked; no split/dividend feed or adjustment verification
@@ -1980,6 +1997,7 @@ equity,EMR,2026-11-27,2026-11-23,158.30999755859375,UNVERIFIED,NO_LARGE_STEP_DET
 equity,EMR,2026-11-28,2026-11-23,158.30999755859375,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-10,167.5399932861328,-5.50912982,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,EMR,2026-12-01,2026-11-30,162.72000122070312,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,158.30999755859375,2.78567603,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,EMR,2026-12-02,2026-11-30,162.72000122070312,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,158.30999755859375,2.78567603,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,EMR,2026-12-03,2026-11-30,162.72000122070312,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,158.30999755859375,2.78567603,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,EOG,2026-10-27,2026-10-26,163.10499572753906,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,EOG,2026-10-29,2026-10-29,161.41000366210938,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,163.10499572753906,-1.03920303,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,EOG,2026-10-30,2026-10-29,161.41000366210938,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,163.10499572753906,-1.03920303,Only recorded dates checked; no split/dividend feed or adjustment verification
@@ -1994,6 +2012,7 @@ equity,EOG,2026-11-27,2026-11-23,145.33999633789062,UNVERIFIED,NO_LARGE_STEP_DET
 equity,EOG,2026-11-28,2026-11-23,145.33999633789062,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-10,151.50999450683594,-4.07233740,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,EOG,2026-12-01,2026-11-30,151.52000427246094,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,145.33999633789062,4.25210409,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,EOG,2026-12-02,2026-11-30,151.52000427246094,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,145.33999633789062,4.25210409,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,EOG,2026-12-03,2026-11-30,151.52000427246094,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,145.33999633789062,4.25210409,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,EQH,2026-10-27,2026-10-26,54.06999969482422,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,EQH,2026-10-29,2026-10-29,54.76499938964844,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,54.06999969482422,1.28537026,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,EQH,2026-10-30,2026-10-29,54.76499938964844,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,54.06999969482422,1.28537026,Only recorded dates checked; no split/dividend feed or adjustment verification
@@ -2008,6 +2027,7 @@ equity,EQH,2026-11-27,2026-11-23,52.15999984741211,UNVERIFIED,NO_LARGE_STEP_DETE
 equity,EQH,2026-11-28,2026-11-23,52.15999984741211,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-10,55.52999877929688,-6.06878985,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,EQH,2026-12-01,2026-11-30,55.040000915527344,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,52.15999984741211,5.52147446,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,EQH,2026-12-02,2026-11-30,55.040000915527344,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,52.15999984741211,5.52147446,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,EQH,2026-12-03,2026-11-30,55.040000915527344,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,52.15999984741211,5.52147446,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,ESTC,2026-10-27,2026-10-26,106.99500274658205,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,ESTC,2026-10-29,2026-10-29,102.91999816894533,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,106.99500274658205,-3.80859337,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,ESTC,2026-10-30,2026-10-29,102.91999816894533,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,106.99500274658205,-3.80859337,Only recorded dates checked; no split/dividend feed or adjustment verification
@@ -2024,6 +2044,7 @@ equity,ESTC,2026-11-27,2026-11-23,81.44999694824219,UNVERIFIED,NO_LARGE_STEP_DET
 equity,ESTC,2026-11-28,2026-11-23,81.44999694824219,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-10,87.25,-6.64756797,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,ESTC,2026-12-01,2026-11-30,84.97000122070312,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,81.44999694824219,4.32167514,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,ESTC,2026-12-02,2026-11-30,84.97000122070312,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,81.44999694824219,4.32167514,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,ESTC,2026-12-03,2026-11-30,84.97000122070312,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,81.44999694824219,4.32167514,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,EW,2026-10-27,2026-10-26,89.79499816894531,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,EW,2026-10-29,2026-10-29,93.87999725341795,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,89.79499816894531,4.54925015,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,EW,2026-10-30,2026-10-29,93.87999725341795,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,89.79499816894531,4.54925015,Only recorded dates checked; no split/dividend feed or adjustment verification
@@ -2040,6 +2061,7 @@ equity,EW,2026-11-27,2026-11-23,105.05999755859376,UNVERIFIED,NO_LARGE_STEP_DETE
 equity,EW,2026-11-28,2026-11-23,105.05999755859376,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-10,104.01000213623048,1.00951389,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,EW,2026-12-01,2026-11-30,104.94000244140624,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,105.05999755859376,-0.11421580,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,EW,2026-12-02,2026-11-30,104.94000244140624,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,105.05999755859376,-0.11421580,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,EW,2026-12-03,2026-11-30,104.94000244140624,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,105.05999755859376,-0.11421580,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,EXLS,2026-10-27,2026-10-26,41.93000030517578,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,EXLS,2026-10-29,2026-10-29,40.810001373291016,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,41.93000030517578,-2.67111596,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,EXLS,2026-10-30,2026-10-29,40.810001373291016,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,41.93000030517578,-2.67111596,Only recorded dates checked; no split/dividend feed or adjustment verification
@@ -2056,6 +2078,7 @@ equity,EXLS,2026-11-27,2026-11-23,43.08000183105469,UNVERIFIED,NO_LARGE_STEP_DET
 equity,EXLS,2026-11-28,2026-11-23,43.08000183105469,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-10,44.29999923706055,-2.75394453,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,EXLS,2026-12-01,2026-11-30,44.630001068115234,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,43.08000183105469,3.59795536,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,EXLS,2026-12-02,2026-11-30,44.630001068115234,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,43.08000183105469,3.59795536,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,EXLS,2026-12-03,2026-11-30,44.630001068115234,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,43.08000183105469,3.59795536,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,EXPD,2026-10-27,2026-10-26,197.82000732421875,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,EXPD,2026-10-29,2026-10-29,196.8300018310547,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,197.82000732421875,-0.50045772,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,EXPD,2026-10-30,2026-10-29,196.8300018310547,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,197.82000732421875,-0.50045772,Only recorded dates checked; no split/dividend feed or adjustment verification
@@ -2072,6 +2095,7 @@ equity,EXPD,2026-11-27,2026-11-23,195.52999877929688,UNVERIFIED,NO_LARGE_STEP_DE
 equity,EXPD,2026-11-28,2026-11-23,195.52999877929688,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-10,189.19000244140625,3.35112652,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,EXPD,2026-12-01,2026-11-30,199.1499938964844,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,195.52999877929688,1.85137582,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,EXPD,2026-12-02,2026-11-30,199.1499938964844,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,195.52999877929688,1.85137582,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,EXPD,2026-12-03,2026-11-30,199.1499938964844,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,195.52999877929688,1.85137582,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FAST,2026-10-27,2026-10-26,52.41999816894531,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FAST,2026-10-29,2026-10-29,51.959999084472656,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,52.41999816894531,-0.87752595,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FAST,2026-10-30,2026-10-29,51.959999084472656,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,52.41999816894531,-0.87752595,Only recorded dates checked; no split/dividend feed or adjustment verification
@@ -2088,6 +2112,7 @@ equity,FAST,2026-11-27,2026-11-23,52.060001373291016,UNVERIFIED,NO_LARGE_STEP_DE
 equity,FAST,2026-11-28,2026-11-23,52.060001373291016,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-10,54.84000015258789,-5.06929025,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FAST,2026-12-01,2026-11-30,52.86000061035156,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,52.060001373291016,1.53668693,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FAST,2026-12-02,2026-11-30,52.86000061035156,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,52.060001373291016,1.53668693,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,FAST,2026-12-03,2026-11-30,52.86000061035156,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,52.060001373291016,1.53668693,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FDS,2026-10-27,2026-10-26,324.0950012207031,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FDS,2026-10-29,2026-10-29,311.2200012207031,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,324.0950012207031,-3.97260061,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FDS,2026-10-30,2026-10-29,311.2200012207031,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,324.0950012207031,-3.97260061,Only recorded dates checked; no split/dividend feed or adjustment verification
@@ -2104,6 +2129,7 @@ equity,FDS,2026-11-27,2026-11-23,312.489990234375,UNVERIFIED,NO_LARGE_STEP_DETEC
 equity,FDS,2026-11-28,2026-11-23,312.489990234375,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-10,325.9800109863281,-4.13829692,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FDS,2026-12-01,2026-11-30,321.3399963378906,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,312.489990234375,2.83209267,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FDS,2026-12-02,2026-11-30,321.3399963378906,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,312.489990234375,2.83209267,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,FDS,2026-12-03,2026-11-30,321.3399963378906,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,312.489990234375,2.83209267,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FFIV,2026-10-27,2026-10-26,465.0400085449219,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FFIV,2026-10-29,2026-10-29,367.0450134277344,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,465.0400085449219,-21.07237943,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FFIV,2026-10-30,2026-10-29,367.0450134277344,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,465.0400085449219,-21.07237943,Only recorded dates checked; no split/dividend feed or adjustment verification
@@ -2120,6 +2146,7 @@ equity,FFIV,2026-11-27,2026-11-23,321.2650146484375,UNVERIFIED,NO_LARGE_STEP_DET
 equity,FFIV,2026-11-28,2026-11-23,321.2650146484375,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-10,317.3099975585937,1.24642057,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FFIV,2026-12-01,2026-11-30,328.6400146484375,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,321.2650146484375,2.29561255,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FFIV,2026-12-02,2026-11-30,328.6400146484375,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,321.2650146484375,2.29561255,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,FFIV,2026-12-03,2026-11-30,328.6400146484375,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,321.2650146484375,2.29561255,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FIGS,2026-10-27,2026-10-26,20.565000534057617,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FIGS,2026-10-29,2026-10-29,22.01000022888184,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,20.565000534057617,7.02649967,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FIGS,2026-10-30,2026-10-29,22.01000022888184,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,20.565000534057617,7.02649967,Only recorded dates checked; no split/dividend feed or adjustment verification
@@ -2136,6 +2163,7 @@ equity,FIGS,2026-11-27,2026-11-23,20.81999969482422,UNVERIFIED,NO_LARGE_STEP_DET
 equity,FIGS,2026-11-28,2026-11-23,20.81999969482422,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-10,22.38999938964844,-7.01205778,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FIGS,2026-12-01,2026-11-30,22.71999931335449,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,20.81999969482422,9.12583884,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FIGS,2026-12-02,2026-11-30,22.71999931335449,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,20.81999969482422,9.12583884,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,FIGS,2026-12-03,2026-11-30,22.71999931335449,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-23,20.81999969482422,9.12583884,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FIVN,2026-10-27,2026-10-26,38.13999938964844,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FIVN,2026-10-29,2026-10-29,37.0,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,38.13999938964844,-2.98898639,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FIVN,2026-10-30,2026-10-29,37.0,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,38.13999938964844,-2.98898639,Only recorded dates checked; no split/dividend feed or adjustment verification
@@ -2151,6 +2179,7 @@ equity,FIVN,2026-11-27,2026-11-24,24.790000915527344,UNVERIFIED,NO_LARGE_STEP_DE
 equity,FIVN,2026-11-28,2026-11-24,24.790000915527344,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-10,27.75,-10.66666337,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FIVN,2026-12-01,2026-11-30,22.89999961853028,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,24.790000915527344,-7.62404690,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FIVN,2026-12-02,2026-11-30,22.89999961853028,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,24.790000915527344,-7.62404690,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,FIVN,2026-12-03,2026-11-30,22.89999961853028,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,24.790000915527344,-7.62404690,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FLYW,2026-10-27,2026-10-26,19.1200008392334,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FLYW,2026-10-29,2026-10-29,19.209999084472656,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,19.1200008392334,0.47070210,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FLYW,2026-10-30,2026-10-29,19.209999084472656,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,19.1200008392334,0.47070210,Only recorded dates checked; no split/dividend feed or adjustment verification
@@ -2166,6 +2195,7 @@ equity,FLYW,2026-11-27,2026-11-24,22.31999969482422,UNVERIFIED,NO_LARGE_STEP_DET
 equity,FLYW,2026-11-28,2026-11-24,22.31999969482422,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-10,22.350000381469727,-0.13423126,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FLYW,2026-12-01,2026-11-30,23.3799991607666,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,22.31999969482422,4.74910161,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FLYW,2026-12-02,2026-11-30,23.3799991607666,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,22.31999969482422,4.74910161,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,FLYW,2026-12-03,2026-11-30,23.3799991607666,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,22.31999969482422,4.74910161,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FNKO,2026-10-27,2026-10-26,6.744999885559082,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FNKO,2026-10-29,2026-10-29,6.695000171661377,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,6.744999885559082,-0.74128562,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FNKO,2026-10-30,2026-10-29,6.695000171661377,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,6.744999885559082,-0.74128562,Only recorded dates checked; no split/dividend feed or adjustment verification
@@ -2181,6 +2211,7 @@ equity,FNKO,2026-11-27,2026-11-24,5.909999847412109,UNVERIFIED,NO_LARGE_STEP_DET
 equity,FNKO,2026-11-28,2026-11-24,5.909999847412109,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-10,7.239999771118164,-18.37016527,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FNKO,2026-12-01,2026-11-30,5.940000057220459,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,5.909999847412109,0.50761778,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FNKO,2026-12-02,2026-11-30,5.940000057220459,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,5.909999847412109,0.50761778,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,FNKO,2026-12-03,2026-11-30,5.940000057220459,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,5.909999847412109,0.50761778,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FROG,2026-10-27,2026-10-26,101.08000183105467,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FROG,2026-10-29,2026-10-29,98.13999938964844,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,101.08000183105467,-2.90858962,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FROG,2026-10-30,2026-10-29,98.13999938964844,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,101.08000183105467,-2.90858962,Only recorded dates checked; no split/dividend feed or adjustment verification
@@ -2196,6 +2227,7 @@ equity,FROG,2026-11-27,2026-11-24,104.56999969482422,UNVERIFIED,NO_LARGE_STEP_DE
 equity,FROG,2026-11-28,2026-11-24,104.56999969482422,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-10,103.5500030517578,0.98502811,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FROG,2026-12-01,2026-11-30,116.88500213623048,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,104.56999969482422,11.77680260,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FROG,2026-12-02,2026-11-30,116.88500213623048,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,104.56999969482422,11.77680260,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,FROG,2026-12-03,2026-11-30,116.88500213623048,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,104.56999969482422,11.77680260,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FRSH,2026-10-27,2026-10-26,15.364999771118164,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FRSH,2026-10-29,2026-10-29,14.914999961853027,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,15.364999771118164,-2.92873294,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FRSH,2026-10-30,2026-10-29,14.914999961853027,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,15.364999771118164,-2.92873294,Only recorded dates checked; no split/dividend feed or adjustment verification
@@ -2211,6 +2243,7 @@ equity,FRSH,2026-11-27,2026-11-24,12.760000228881836,UNVERIFIED,NO_LARGE_STEP_DE
 equity,FRSH,2026-11-28,2026-11-24,12.760000228881836,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-10,11.880000114440918,7.40740830,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FRSH,2026-12-01,2026-11-30,12.609999656677246,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,12.760000228881836,-1.17555305,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FRSH,2026-12-02,2026-11-30,12.609999656677246,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,12.760000228881836,-1.17555305,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,FRSH,2026-12-03,2026-11-30,12.609999656677246,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,12.760000228881836,-1.17555305,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FSLY,2026-10-27,2026-10-26,25.61000061035156,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FSLY,2026-10-29,2026-10-29,25.86000061035156,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,25.61000061035156,0.97618116,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FSLY,2026-10-30,2026-10-29,25.86000061035156,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,25.61000061035156,0.97618116,Only recorded dates checked; no split/dividend feed or adjustment verification
@@ -2226,6 +2259,7 @@ equity,FSLY,2026-11-27,2026-11-24,15.630000114440918,UNVERIFIED,NO_LARGE_STEP_DE
 equity,FSLY,2026-11-28,2026-11-24,15.630000114440918,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-10,16.239999771118164,-3.75615557,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FSLY,2026-12-01,2026-11-30,17.719999313354492,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,15.630000114440918,13.37171583,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FSLY,2026-12-02,2026-11-30,17.719999313354492,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,15.630000114440918,13.37171583,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,FSLY,2026-12-03,2026-11-30,17.719999313354492,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,15.630000114440918,13.37171583,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FTDR,2026-10-27,2026-10-26,84.94000244140625,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FTDR,2026-10-29,2026-10-29,86.4749984741211,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,84.94000244140625,1.80715327,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FTDR,2026-10-30,2026-10-29,86.4749984741211,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,84.94000244140625,1.80715327,Only recorded dates checked; no split/dividend feed or adjustment verification
@@ -2241,6 +2275,7 @@ equity,FTDR,2026-11-27,2026-11-24,93.18000030517578,UNVERIFIED,NO_LARGE_STEP_DET
 equity,FTDR,2026-11-28,2026-11-24,93.18000030517578,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-10,98.5,-5.40101492,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FTDR,2026-12-01,2026-11-30,93.6999969482422,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,93.18000030517578,0.55805606,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FTDR,2026-12-02,2026-11-30,93.6999969482422,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,93.18000030517578,0.55805606,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,FTDR,2026-12-03,2026-11-30,93.6999969482422,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,93.18000030517578,0.55805606,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FTNT,2026-10-27,2026-10-26,183.6499938964844,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FTNT,2026-10-29,2026-10-29,137.96499633789062,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,183.6499938964844,-24.87612256,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FTNT,2026-10-30,2026-10-29,137.96499633789062,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,183.6499938964844,-24.87612256,Only recorded dates checked; no split/dividend feed or adjustment verification
@@ -2256,6 +2291,7 @@ equity,FTNT,2026-11-27,2026-11-24,132.5,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-1
 equity,FTNT,2026-11-28,2026-11-24,132.5,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-10,123.56999969482422,7.22667341,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FTNT,2026-12-01,2026-11-30,144.4199981689453,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,132.5,8.99622503,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FTNT,2026-12-02,2026-11-30,144.4199981689453,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,132.5,8.99622503,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,FTNT,2026-12-03,2026-11-30,144.4199981689453,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,132.5,8.99622503,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FWDI,2026-10-27,2026-10-26,6.804999828338623,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FWDI,2026-10-29,2026-10-29,6.949900150299072,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,6.804999828338623,2.12932146,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,FWDI,2026-10-30,2026-10-29,6.949900150299072,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,6.804999828338623,2.12932146,Only recorded dates checked; no split/dividend feed or adjustment verification
@@ -2280,6 +2316,7 @@ equity,G,2026-11-27,2026-11-24,42.91999816894531,UNVERIFIED,NO_LARGE_STEP_DETECT
 equity,G,2026-11-28,2026-11-24,42.91999816894531,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-10,43.06999969482422,-0.34827380,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,G,2026-12-01,2026-11-30,45.2400016784668,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,42.91999816894531,5.40541381,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,G,2026-12-02,2026-11-30,45.2400016784668,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,42.91999816894531,5.40541381,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,G,2026-12-03,2026-11-30,45.2400016784668,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,42.91999816894531,5.40541381,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,GCT,2026-10-27,2026-10-26,60.09000015258789,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,GCT,2026-10-29,2026-10-29,61.45000076293945,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,60.09000015258789,2.26327277,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,GCT,2026-10-30,2026-10-29,61.45000076293945,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,60.09000015258789,2.26327277,Only recorded dates checked; no split/dividend feed or adjustment verification
@@ -2295,6 +2332,7 @@ equity,GCT,2026-11-27,2026-11-24,58.959999084472656,UNVERIFIED,NO_LARGE_STEP_DET
 equity,GCT,2026-11-28,2026-11-24,58.959999084472656,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-10,61.77000045776367,-4.54913607,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,GCT,2026-12-01,2026-11-30,67.3499984741211,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,58.959999084472656,14.22998562,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,GCT,2026-12-02,2026-11-30,67.3499984741211,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,58.959999084472656,14.22998562,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,GCT,2026-12-03,2026-11-30,67.3499984741211,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,58.959999084472656,14.22998562,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,GDDY,2026-10-27,2026-10-26,110.18000030517578,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,GDDY,2026-10-29,2026-10-29,104.37999725341795,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,110.18000030517578,-5.26411602,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,GDDY,2026-10-30,2026-10-29,104.37999725341795,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,110.18000030517578,-5.26411602,Only recorded dates checked; no split/dividend feed or adjustment verification
@@ -2310,6 +2348,7 @@ equity,GDDY,2026-11-27,2026-11-24,102.27999877929688,UNVERIFIED,NO_LARGE_STEP_DE
 equity,GDDY,2026-11-28,2026-11-24,102.27999877929688,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-10,113.12999725341795,-9.59073521,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,GDDY,2026-12-01,2026-11-30,103.29000091552734,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,102.27999877929688,0.98748743,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,GDDY,2026-12-02,2026-11-30,103.29000091552734,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,102.27999877929688,0.98748743,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,GDDY,2026-12-03,2026-11-30,103.29000091552734,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,102.27999877929688,0.98748743,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,GDYN,2026-10-27,2026-10-26,8.614999771118164,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,GDYN,2026-10-29,2026-10-29,8.604999542236328,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,8.614999771118164,-0.11607927,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,GDYN,2026-10-30,2026-10-29,8.604999542236328,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,8.614999771118164,-0.11607927,Only recorded dates checked; no split/dividend feed or adjustment verification
@@ -2325,6 +2364,7 @@ equity,GDYN,2026-11-27,2026-11-24,13.880000114440918,UNVERIFIED,NO_LARGE_STEP_DE
 equity,GDYN,2026-11-28,2026-11-24,13.880000114440918,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-10,14.0600004196167,-1.28022973,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,GDYN,2026-12-01,2026-11-30,14.470000267028809,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,13.880000114440918,4.25072153,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,GDYN,2026-12-02,2026-11-30,14.470000267028809,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,13.880000114440918,4.25072153,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,GDYN,2026-12-03,2026-11-30,14.470000267028809,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,13.880000114440918,4.25072153,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,GILD,2026-10-27,2026-10-26,158.2899932861328,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,GILD,2026-10-29,2026-10-26,158.2899932861328,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,GILD,2026-10-30,2026-10-29,162.25999450683594,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,158.2899932861328,2.50805571,Only recorded dates checked; no split/dividend feed or adjustment verification
@@ -2340,6 +2380,7 @@ equity,GILD,2026-11-27,2026-11-24,178.2899932861328,UNVERIFIED,NO_LARGE_STEP_DET
 equity,GILD,2026-11-28,2026-11-24,178.2899932861328,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-10,170.8699951171875,4.34248164,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,GILD,2026-12-01,2026-11-30,175.05999755859375,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,178.2899932861328,-1.81165284,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,GILD,2026-12-02,2026-11-30,175.05999755859375,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,178.2899932861328,-1.81165284,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,GILD,2026-12-03,2026-11-30,175.05999755859375,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,178.2899932861328,-1.81165284,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,GKOS,2026-10-27,2026-10-26,181.19000244140625,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,GKOS,2026-10-29,2026-10-26,181.19000244140625,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,GKOS,2026-10-30,2026-10-29,234.77999877929688,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,181.19000244140625,29.57668504,Only recorded dates checked; no split/dividend feed or adjustment verification
@@ -2355,6 +2396,7 @@ equity,GKOS,2026-11-27,2026-11-24,256.9800109863281,UNVERIFIED,NO_LARGE_STEP_DET
 equity,GKOS,2026-11-28,2026-11-24,256.9800109863281,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-10,236.19000244140625,8.80223902,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,GKOS,2026-12-01,2026-11-30,262.2099914550781,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,256.9800109863281,2.03517015,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,GKOS,2026-12-02,2026-11-30,262.2099914550781,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,256.9800109863281,2.03517015,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,GKOS,2026-12-03,2026-11-30,262.2099914550781,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,256.9800109863281,2.03517015,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,GRMN,2026-10-27,2026-10-26,293.5899963378906,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,GRMN,2026-10-29,2026-10-26,293.5899963378906,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,GRMN,2026-10-30,2026-10-29,277.25,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,293.5899963378906,-5.56558348,Only recorded dates checked; no split/dividend feed or adjustment verification
@@ -2370,6 +2412,7 @@ equity,GRMN,2026-11-27,2026-11-24,282.0199890136719,UNVERIFIED,NO_LARGE_STEP_DET
 equity,GRMN,2026-11-28,2026-11-24,282.0199890136719,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-10,288.6600036621094,-2.30028912,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,GRMN,2026-12-01,2026-11-30,287.0199890136719,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,282.0199890136719,1.77292398,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,GRMN,2026-12-02,2026-11-30,287.0199890136719,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,282.0199890136719,1.77292398,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,GRMN,2026-12-03,2026-11-30,287.0199890136719,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,282.0199890136719,1.77292398,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,GRNT,2026-10-27,2026-10-26,5.855000019073486,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,GRNT,2026-10-29,2026-10-26,5.855000019073486,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,GRNT,2026-10-30,2026-10-29,5.755000114440918,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,5.855000019073486,-1.70794030,Only recorded dates checked; no split/dividend feed or adjustment verification
@@ -2385,6 +2428,7 @@ equity,GRNT,2026-11-27,2026-11-24,5.570000171661377,UNVERIFIED,NO_LARGE_STEP_DET
 equity,GRNT,2026-11-28,2026-11-24,5.570000171661377,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-10,6.03000020980835,-7.62852441,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,GRNT,2026-12-01,2026-11-30,5.809999942779541,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,5.570000171661377,4.30879289,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,GRNT,2026-12-02,2026-11-30,5.809999942779541,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,5.570000171661377,4.30879289,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,GRNT,2026-12-03,2026-11-30,5.809999942779541,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,5.570000171661377,4.30879289,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,GTE,2026-10-27,2026-10-26,11.395000457763672,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,GTE,2026-10-29,2026-10-26,11.395000457763672,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,GTE,2026-10-30,2026-10-26,11.395000457763672,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
@@ -2400,6 +2444,7 @@ equity,GTE,2026-11-27,2026-11-24,8.649999618530273,UNVERIFIED,NO_LARGE_STEP_DETE
 equity,GTE,2026-11-28,2026-11-24,8.649999618530273,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-10,9.460000038146973,-8.56237227,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,GTE,2026-12-01,2026-11-30,9.329999923706056,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,8.649999618530273,7.86127555,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,GTE,2026-12-02,2026-11-30,9.329999923706056,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,8.649999618530273,7.86127555,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,GTE,2026-12-03,2026-11-30,9.329999923706056,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,8.649999618530273,7.86127555,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,HALO,2026-10-27,2026-10-26,126.97000122070312,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,HALO,2026-10-29,2026-10-26,126.97000122070312,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,HALO,2026-10-30,2026-10-29,131.57000732421875,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,126.97000122070312,3.62290782,Only recorded dates checked; no split/dividend feed or adjustment verification
@@ -2415,6 +2460,7 @@ equity,HALO,2026-11-27,2026-11-24,94.98999786376952,UNVERIFIED,NO_LARGE_STEP_DET
 equity,HALO,2026-11-28,2026-11-24,94.98999786376952,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-10,102.9800033569336,-7.75879320,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,HALO,2026-12-01,2026-11-30,94.79000091552734,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,94.98999786376952,-0.21054527,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,HALO,2026-12-02,2026-11-30,94.79000091552734,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,94.98999786376952,-0.21054527,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,HALO,2026-12-03,2026-11-30,94.79000091552734,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,94.98999786376952,-0.21054527,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,HAS,2026-10-27,2026-10-26,117.83000183105467,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,HAS,2026-10-29,2026-10-26,117.83000183105467,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,HAS,2026-10-30,2026-10-29,117.6156005859375,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,117.83000183105467,-0.18195811,Only recorded dates checked; no split/dividend feed or adjustment verification
@@ -2430,6 +2476,7 @@ equity,HAS,2026-11-27,2026-11-24,112.23999786376952,UNVERIFIED,NO_LARGE_STEP_DET
 equity,HAS,2026-11-28,2026-11-24,112.23999786376952,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-10,121.81999969482422,-7.86406325,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,HAS,2026-12-01,2026-11-30,112.05999755859376,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,112.23999786376952,-0.16037091,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,HAS,2026-12-02,2026-11-30,112.05999755859376,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,112.23999786376952,-0.16037091,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,HAS,2026-12-03,2026-11-30,112.05999755859376,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,112.23999786376952,-0.16037091,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,HPK,2026-10-27,2026-10-26,11.5600004196167,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,HPK,2026-10-29,2026-10-26,11.5600004196167,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,HPK,2026-10-30,2026-10-29,10.75,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,11.5600004196167,-7.00692379,Only recorded dates checked; no split/dividend feed or adjustment verification
@@ -2445,6 +2492,7 @@ equity,HPK,2026-11-27,2026-11-24,6.880000114440918,UNVERIFIED,NO_LARGE_STEP_DETE
 equity,HPK,2026-11-28,2026-11-24,6.880000114440918,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-10,6.820000171661377,0.87976453,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,HPK,2026-12-01,2026-11-30,7.519999980926514,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,6.880000114440918,9.30232349,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,HPK,2026-12-02,2026-11-30,7.519999980926514,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,6.880000114440918,9.30232349,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,HPK,2026-12-03,2026-11-30,7.519999980926514,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,6.880000114440918,9.30232349,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,IFF,2026-10-27,2026-10-26,94.41000366210938,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,IFF,2026-10-29,2026-10-26,94.41000366210938,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,IFF,2026-10-30,2026-10-29,90.68000030517578,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,94.41000366210938,-3.95085607,Only recorded dates checked; no split/dividend feed or adjustment verification
@@ -2462,6 +2510,7 @@ equity,IFF,2026-11-27,2026-11-24,85.31999969482422,UNVERIFIED,NO_LARGE_STEP_DETE
 equity,IFF,2026-11-28,2026-11-24,85.31999969482422,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-16,79.98999786376953,6.66333538,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,IFF,2026-12-01,2026-11-30,84.66000366210938,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,85.31999969482422,-0.77355372,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,IFF,2026-12-02,2026-11-30,84.66000366210938,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,85.31999969482422,-0.77355372,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,IFF,2026-12-03,2026-11-30,84.66000366210938,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,85.31999969482422,-0.77355372,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,IQV,2026-10-27,2026-10-26,280.7149963378906,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,IQV,2026-10-29,2026-10-26,280.7149963378906,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,IQV,2026-10-30,2026-10-29,276.57000732421875,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,280.7149963378906,-1.47658268,Only recorded dates checked; no split/dividend feed or adjustment verification
@@ -2479,6 +2528,7 @@ equity,IQV,2026-11-27,2026-11-24,252.009994506836,UNVERIFIED,NO_LARGE_STEP_DETEC
 equity,IQV,2026-11-28,2026-11-24,252.009994506836,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-16,264.7300109863281,-4.80490158,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,IQV,2026-12-01,2026-11-30,254.69000244140625,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,252.009994506836,1.06345303,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,IQV,2026-12-02,2026-11-30,254.69000244140625,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,252.009994506836,1.06345303,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,IQV,2026-12-03,2026-11-30,254.69000244140625,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,252.009994506836,1.06345303,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,IT,2026-10-27,2026-10-26,231.02999877929688,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,IT,2026-10-29,2026-10-26,231.02999877929688,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,IT,2026-10-30,2026-10-29,217.6649932861328,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-10-26,231.02999877929688,-5.78496540,Only recorded dates checked; no split/dividend feed or adjustment verification
@@ -2494,6 +2544,7 @@ equity,IT,2026-11-25,2026-11-24,180.0800018310547,UNVERIFIED,NO_LARGE_STEP_DETEC
 equity,IT,2026-11-26,2026-11-24,180.0800018310547,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-16,187.52999877929688,-3.97269610,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,IT,2026-11-27,2026-11-24,180.0800018310547,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-16,187.52999877929688,-3.97269610,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,IT,2026-11-28,2026-11-24,180.0800018310547,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-16,187.52999877929688,-3.97269610,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,IT,2026-12-03,2026-12-02,185.5800018310547,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,180.0800018310547,3.05419810,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,KMI,2026-10-27,2026-10-26,33.939998626708984,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,KMI,2026-10-29,2026-10-26,33.939998626708984,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,KMI,2026-10-30,2026-10-29,33.974998474121094,UNVERIFIED,SAME_DATE_PRICE_CONFLICT,,,,"Conflicting recorded prices for the same ticker and price date; original rows preserved, price-step comparisons touching this date withheld"
@@ -2509,6 +2560,7 @@ equity,KMI,2026-11-25,2026-11-24,31.07999992370605,UNVERIFIED,NO_LARGE_STEP_DETE
 equity,KMI,2026-11-26,2026-11-24,31.07999992370605,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-16,31.420000076293945,-1.08211379,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,KMI,2026-11-27,2026-11-24,31.07999992370605,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-16,31.420000076293945,-1.08211379,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,KMI,2026-11-28,2026-11-24,31.07999992370605,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-16,31.420000076293945,-1.08211379,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,KMI,2026-12-03,2026-12-02,33.75,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,31.07999992370605,8.59073386,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,KNTK,2026-10-27,2026-10-26,55.970001220703125,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,KNTK,2026-10-29,2026-10-26,55.970001220703125,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,KNTK,2026-10-30,2026-10-29,58.38999938964844,UNVERIFIED,SAME_DATE_PRICE_CONFLICT,,,,"Conflicting recorded prices for the same ticker and price date; original rows preserved, price-step comparisons touching this date withheld"
@@ -2524,6 +2576,7 @@ equity,KNTK,2026-11-25,2026-11-24,53.88999938964844,UNVERIFIED,NO_LARGE_STEP_DET
 equity,KNTK,2026-11-26,2026-11-24,53.88999938964844,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-16,54.970001220703125,-1.96471131,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,KNTK,2026-11-27,2026-11-24,53.88999938964844,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-16,54.970001220703125,-1.96471131,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,KNTK,2026-11-28,2026-11-24,53.88999938964844,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-16,54.970001220703125,-1.96471131,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,KNTK,2026-12-03,2026-12-02,60.525001525878906,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,53.88999938964844,12.31212138,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,LNG,2026-10-27,2026-10-26,300.5899963378906,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,LNG,2026-10-29,2026-10-26,300.5899963378906,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,LNG,2026-10-30,2026-10-29,309.260009765625,UNVERIFIED,SAME_DATE_PRICE_CONFLICT,,,,"Conflicting recorded prices for the same ticker and price date; original rows preserved, price-step comparisons touching this date withheld"
@@ -2539,6 +2592,7 @@ equity,LNG,2026-11-25,2026-11-24,296.010009765625,UNVERIFIED,NO_LARGE_STEP_DETEC
 equity,LNG,2026-11-26,2026-11-24,296.010009765625,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-16,305.20001220703125,-3.01114092,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,LNG,2026-11-27,2026-11-24,296.010009765625,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-16,305.20001220703125,-3.01114092,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,LNG,2026-11-28,2026-11-24,296.010009765625,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-16,305.20001220703125,-3.01114092,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,LNG,2026-12-03,2026-12-02,328.2200012207031,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,296.010009765625,10.88138590,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,LTC,2026-10-27,2026-10-26,43.959999084472656,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,LTC,2026-10-29,2026-10-26,43.959999084472656,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,LTC,2026-10-30,2026-10-29,43.68000030517578,UNVERIFIED,SAME_DATE_PRICE_CONFLICT,,,,"Conflicting recorded prices for the same ticker and price date; original rows preserved, price-step comparisons touching this date withheld"
@@ -2554,6 +2608,7 @@ equity,LTC,2026-11-25,2026-11-24,43.65999984741211,UNVERIFIED,NO_LARGE_STEP_DETE
 equity,LTC,2026-11-26,2026-11-24,43.65999984741211,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-16,42.709999084472656,2.22430528,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,LTC,2026-11-27,2026-11-24,43.65999984741211,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-16,42.709999084472656,2.22430528,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,LTC,2026-11-28,2026-11-24,43.65999984741211,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-16,42.709999084472656,2.22430528,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,LTC,2026-12-03,2026-12-02,41.65999984741211,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-24,43.65999984741211,-4.58085205,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,MANH,2026-10-27,2026-10-26,236.3999938964844,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,MANH,2026-10-29,2026-10-26,236.3999938964844,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,MANH,2026-10-30,2026-10-29,239.42999267578125,UNVERIFIED,SAME_DATE_PRICE_CONFLICT,,,,"Conflicting recorded prices for the same ticker and price date; original rows preserved, price-step comparisons touching this date withheld"
@@ -2569,6 +2624,7 @@ equity,MANH,2026-11-25,2026-11-24,249.66000366210932,UNVERIFIED,SAME_DATE_PRICE_
 equity,MANH,2026-11-26,2026-11-24,249.6600036621093,UNVERIFIED,SAME_DATE_PRICE_CONFLICT,,,,"Conflicting recorded prices for the same ticker and price date; original rows preserved, price-step comparisons touching this date withheld"
 equity,MANH,2026-11-27,2026-11-24,249.6600036621093,UNVERIFIED,SAME_DATE_PRICE_CONFLICT,,,,"Conflicting recorded prices for the same ticker and price date; original rows preserved, price-step comparisons touching this date withheld"
 equity,MANH,2026-11-28,2026-11-24,249.6600036621093,UNVERIFIED,SAME_DATE_PRICE_CONFLICT,,,,"Conflicting recorded prices for the same ticker and price date; original rows preserved, price-step comparisons touching this date withheld"
+equity,MANH,2026-12-03,2026-12-02,257.9349975585937,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,MKTX,2026-10-27,2026-10-26,165.02000427246094,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,MKTX,2026-10-29,2026-10-26,165.02000427246094,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,MKTX,2026-10-30,2026-10-29,164.92999267578125,UNVERIFIED,SAME_DATE_PRICE_CONFLICT,,,,"Conflicting recorded prices for the same ticker and price date; original rows preserved, price-step comparisons touching this date withheld"
@@ -2583,6 +2639,7 @@ equity,MKTX,2026-11-19,2026-11-16,165.44000244140625,UNVERIFIED,NO_LARGE_STEP_DE
 equity,MKTX,2026-11-26,2026-11-25,165.5,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-16,165.44000244140625,0.03626545,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,MKTX,2026-11-27,2026-11-25,165.5,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-16,165.44000244140625,0.03626545,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,MKTX,2026-11-28,2026-11-25,165.5,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-16,165.44000244140625,0.03626545,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,MKTX,2026-12-03,2026-12-02,165.80999755859375,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-25,165.5,0.18730970,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,MMSI,2026-10-27,2026-10-26,94.1999969482422,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,MMSI,2026-10-29,2026-10-26,94.1999969482422,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,MMSI,2026-10-30,2026-10-29,91.88999938964844,UNVERIFIED,SAME_DATE_PRICE_CONFLICT,,,,"Conflicting recorded prices for the same ticker and price date; original rows preserved, price-step comparisons touching this date withheld"
@@ -2597,6 +2654,7 @@ equity,MMSI,2026-11-19,2026-11-16,86.3499984741211,UNVERIFIED,NO_LARGE_STEP_DETE
 equity,MMSI,2026-11-26,2026-11-25,86.93000030517578,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-16,86.3499984741211,0.67168714,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,MMSI,2026-11-27,2026-11-25,86.93000030517578,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-16,86.3499984741211,0.67168714,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,MMSI,2026-11-28,2026-11-25,86.93000030517578,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-16,86.3499984741211,0.67168714,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,MMSI,2026-12-03,2026-12-02,83.62999725341797,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-25,86.93000030517578,-3.79616133,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,MPC,2026-10-27,2026-10-26,470.6400146484375,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,MPC,2026-10-29,2026-10-26,470.6400146484375,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,MPC,2026-10-30,2026-10-29,432.1300048828125,UNVERIFIED,SAME_DATE_PRICE_CONFLICT,,,,"Conflicting recorded prices for the same ticker and price date; original rows preserved, price-step comparisons touching this date withheld"
@@ -2611,6 +2669,7 @@ equity,MPC,2026-11-19,2026-11-16,402.1900024414063,UNVERIFIED,NO_LARGE_STEP_DETE
 equity,MPC,2026-11-26,2026-11-25,346.2699890136719,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-16,402.1900024414063,-13.90387953,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,MPC,2026-11-27,2026-11-25,346.2699890136719,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-16,402.1900024414063,-13.90387953,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,MPC,2026-11-28,2026-11-25,346.2699890136719,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-16,402.1900024414063,-13.90387953,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,MPC,2026-12-03,2026-12-02,376.9800109863281,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-25,346.2699890136719,8.86880843,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,MUR,2026-10-27,2026-10-26,44.220001220703125,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,MUR,2026-10-29,2026-10-26,44.220001220703125,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,MUR,2026-10-30,2026-10-29,42.470001220703125,UNVERIFIED,SAME_DATE_PRICE_CONFLICT,,,,"Conflicting recorded prices for the same ticker and price date; original rows preserved, price-step comparisons touching this date withheld"
@@ -2625,6 +2684,7 @@ equity,MUR,2026-11-19,2026-11-16,35.31999969482422,UNVERIFIED,NO_LARGE_STEP_DETE
 equity,MUR,2026-11-26,2026-11-25,32.560001373291016,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-16,35.31999969482422,-7.81426485,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,MUR,2026-11-27,2026-11-25,32.560001373291016,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-16,35.31999969482422,-7.81426485,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,MUR,2026-11-28,2026-11-25,32.560001373291016,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-16,35.31999969482422,-7.81426485,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,MUR,2026-12-03,2026-12-02,33.4900016784668,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-25,32.560001373291016,2.85626617,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,NDAQ,2026-10-27,2026-10-26,104.72000122070312,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,NDAQ,2026-10-29,2026-10-26,104.72000122070312,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,NDAQ,2026-10-30,2026-10-29,106.41999816894533,UNVERIFIED,SAME_DATE_PRICE_CONFLICT,,,,"Conflicting recorded prices for the same ticker and price date; original rows preserved, price-step comparisons touching this date withheld"
@@ -2639,6 +2699,7 @@ equity,NDAQ,2026-11-19,2026-11-16,108.5199966430664,UNVERIFIED,NO_LARGE_STEP_DET
 equity,NDAQ,2026-11-26,2026-11-25,107.06999969482422,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-16,108.5199966430664,-1.33615646,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,NDAQ,2026-11-27,2026-11-25,107.06999969482422,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-16,108.5199966430664,-1.33615646,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,NDAQ,2026-11-28,2026-11-25,107.06999969482422,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-16,108.5199966430664,-1.33615646,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,NDAQ,2026-12-03,2026-12-02,113.40499877929688,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-25,107.06999969482422,5.91668918,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,NE,2026-10-27,2026-10-26,47.810001373291016,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,NE,2026-10-29,2026-10-26,47.810001373291016,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,NE,2026-10-30,2026-10-29,47.09000015258789,UNVERIFIED,SAME_DATE_PRICE_CONFLICT,,,,"Conflicting recorded prices for the same ticker and price date; original rows preserved, price-step comparisons touching this date withheld"
@@ -2653,6 +2714,7 @@ equity,NE,2026-11-19,2026-11-16,41.16999816894531,UNVERIFIED,NO_LARGE_STEP_DETEC
 equity,NE,2026-11-26,2026-11-25,37.970001220703125,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-16,41.16999816894531,-7.77264292,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,NE,2026-11-27,2026-11-25,37.970001220703125,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-16,41.16999816894531,-7.77264292,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,NE,2026-11-28,2026-11-25,37.970001220703125,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-16,41.16999816894531,-7.77264292,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,NE,2026-12-03,2026-12-02,39.817501068115234,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-25,37.970001220703125,4.86568288,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,NTSK,2026-10-27,2026-10-26,25.209999084472656,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,NTSK,2026-10-29,2026-10-26,25.209999084472656,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,NTSK,2026-10-30,2026-10-29,25.795000076293945,UNVERIFIED,SAME_DATE_PRICE_CONFLICT,,,,"Conflicting recorded prices for the same ticker and price date; original rows preserved, price-step comparisons touching this date withheld"
@@ -2667,6 +2729,7 @@ equity,NTSK,2026-11-19,2026-11-16,21.86000061035156,UNVERIFIED,NO_LARGE_STEP_DET
 equity,NTSK,2026-11-26,2026-11-25,26.440000534057617,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-16,21.86000061035156,20.95150867,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,NTSK,2026-11-27,2026-11-25,26.440000534057617,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-16,21.86000061035156,20.95150867,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,NTSK,2026-11-28,2026-11-25,26.440000534057617,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-16,21.86000061035156,20.95150867,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,NTSK,2026-12-03,2026-12-02,27.625,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-25,26.440000534057617,4.48184358,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,NWE,2026-10-27,2026-10-26,78.44999694824219,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,NWE,2026-10-29,2026-10-26,78.44999694824219,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,NWE,2026-10-30,2026-10-29,79.31999969482422,UNVERIFIED,SAME_DATE_PRICE_CONFLICT,,,,"Conflicting recorded prices for the same ticker and price date; original rows preserved, price-step comparisons touching this date withheld"
@@ -2688,6 +2751,7 @@ equity,OSPN,2026-11-19,2026-11-17,22.0,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11
 equity,OSPN,2026-11-26,2026-11-25,23.38999938964844,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-17,22.0,6.31817904,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,OSPN,2026-11-27,2026-11-25,23.38999938964844,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-17,22.0,6.31817904,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,OSPN,2026-11-28,2026-11-25,23.38999938964844,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-17,22.0,6.31817904,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,OSPN,2026-12-03,2026-12-02,24.190000534057617,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-25,23.38999938964844,3.42027005,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,OTEX,2026-10-27,2026-10-26,27.6299991607666,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,OTEX,2026-10-29,2026-10-26,27.6299991607666,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,OTEX,2026-10-30,2026-10-29,26.850000381469727,UNVERIFIED,SAME_DATE_PRICE_CONFLICT,,,,"Conflicting recorded prices for the same ticker and price date; original rows preserved, price-step comparisons touching this date withheld"
@@ -2701,6 +2765,7 @@ equity,OTEX,2026-11-19,2026-11-17,23.86000061035156,UNVERIFIED,NO_LARGE_STEP_DET
 equity,OTEX,2026-11-26,2026-11-25,23.709999084472656,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-17,23.86000061035156,-0.62867360,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,OTEX,2026-11-27,2026-11-25,23.709999084472656,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-17,23.86000061035156,-0.62867360,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,OTEX,2026-11-28,2026-11-25,23.709999084472656,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-17,23.86000061035156,-0.62867360,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,OTEX,2026-12-03,2026-12-02,23.100000381469727,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-25,23.709999084472656,-2.57274874,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,OVV,2026-10-27,2026-10-26,72.55000305175781,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,OVV,2026-10-29,2026-10-26,72.55000305175781,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,OVV,2026-10-30,2026-10-29,70.55999755859375,UNVERIFIED,SAME_DATE_PRICE_CONFLICT,,,,"Conflicting recorded prices for the same ticker and price date; original rows preserved, price-step comparisons touching this date withheld"
@@ -2714,6 +2779,7 @@ equity,OVV,2026-11-19,2026-11-17,63.84000015258789,UNVERIFIED,NO_LARGE_STEP_DETE
 equity,OVV,2026-11-26,2026-11-25,61.02000045776367,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-17,63.84000015258789,-4.41729274,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,OVV,2026-11-27,2026-11-25,61.02000045776367,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-17,63.84000015258789,-4.41729274,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,OVV,2026-11-28,2026-11-25,61.02000045776367,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-17,63.84000015258789,-4.41729274,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,OVV,2026-12-03,2026-12-02,64.12999725341797,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-25,61.02000045776367,5.09668432,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,OXY,2026-10-27,2026-10-26,64.06999969482422,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,OXY,2026-10-29,2026-10-26,64.06999969482422,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,OXY,2026-10-30,2026-10-29,62.29999923706055,UNVERIFIED,SAME_DATE_PRICE_CONFLICT,,,,"Conflicting recorded prices for the same ticker and price date; original rows preserved, price-step comparisons touching this date withheld"
@@ -2727,6 +2793,7 @@ equity,OXY,2026-11-19,2026-11-17,56.52000045776367,UNVERIFIED,NO_LARGE_STEP_DETE
 equity,OXY,2026-11-26,2026-11-25,53.95000076293945,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-17,56.52000045776367,-4.54706241,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,OXY,2026-11-27,2026-11-25,53.95000076293945,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-17,56.52000045776367,-4.54706241,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,OXY,2026-11-28,2026-11-25,53.95000076293945,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-17,56.52000045776367,-4.54706241,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,OXY,2026-12-03,2026-12-02,56.29999923706055,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-25,53.95000076293945,4.35588219,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,PAGP,2026-10-27,2026-10-26,28.8700008392334,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,PAGP,2026-10-29,2026-10-26,28.8700008392334,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,PAGP,2026-10-30,2026-10-29,28.834999084472656,UNVERIFIED,SAME_DATE_PRICE_CONFLICT,,,,"Conflicting recorded prices for the same ticker and price date; original rows preserved, price-step comparisons touching this date withheld"
@@ -2740,6 +2807,7 @@ equity,PAGP,2026-11-19,2026-11-17,26.209999084472656,UNVERIFIED,NO_LARGE_STEP_DE
 equity,PAGP,2026-11-26,2026-11-25,25.479999542236328,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-17,26.209999084472656,-2.78519484,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,PAGP,2026-11-27,2026-11-25,25.479999542236328,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-17,26.209999084472656,-2.78519484,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,PAGP,2026-11-28,2026-11-25,25.479999542236328,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-17,26.209999084472656,-2.78519484,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,PAGP,2026-12-03,2026-12-02,26.290000915527344,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-25,25.479999542236328,3.17896934,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,PAYC,2026-10-27,2026-10-26,268.25,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,PAYC,2026-10-29,2026-10-26,268.25,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,PAYC,2026-10-30,2026-10-29,258.7149963378906,UNVERIFIED,SAME_DATE_PRICE_CONFLICT,,,,"Conflicting recorded prices for the same ticker and price date; original rows preserved, price-step comparisons touching this date withheld"
@@ -2753,6 +2821,7 @@ equity,PAYC,2026-11-19,2026-11-17,247.8999938964844,UNVERIFIED,NO_LARGE_STEP_DET
 equity,PAYC,2026-11-26,2026-11-25,247.4900054931641,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-17,247.8999938964844,-0.16538460,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,PAYC,2026-11-27,2026-11-25,247.4900054931641,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-17,247.8999938964844,-0.16538460,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,PAYC,2026-11-28,2026-11-25,247.4900054931641,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-17,247.8999938964844,-0.16538460,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,PAYC,2026-12-03,2026-12-02,249.72000122070312,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-25,247.4900054931641,0.90104476,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,PCRX,2026-10-27,2026-10-26,36.380001068115234,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,PCRX,2026-10-29,2026-10-26,36.380001068115234,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,PCRX,2026-10-30,2026-10-29,36.38899993896485,UNVERIFIED,SAME_DATE_PRICE_CONFLICT,,,,"Conflicting recorded prices for the same ticker and price date; original rows preserved, price-step comparisons touching this date withheld"
@@ -2776,6 +2845,7 @@ equity,PD,2026-11-19,2026-11-17,15.34000015258789,UNVERIFIED,NO_LARGE_STEP_DETEC
 equity,PD,2026-11-26,2026-11-25,15.130000114440918,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-17,15.34000015258789,-1.36897025,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,PD,2026-11-27,2026-11-25,15.130000114440918,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-17,15.34000015258789,-1.36897025,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,PD,2026-11-28,2026-11-25,15.130000114440918,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-17,15.34000015258789,-1.36897025,Only recorded dates checked; no split/dividend feed or adjustment verification
+equity,PD,2026-12-03,2026-12-02,15.010000228881836,UNVERIFIED,NO_LARGE_STEP_DETECTED,2026-11-25,15.130000114440918,-0.79312548,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,PR,2026-10-27,2026-10-26,25.770000457763672,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,PR,2026-10-29,2026-10-26,25.770000457763672,UNVERIFIED,NO_PRIOR_DISTINCT_DATE,,,,Only recorded dates checked; no split/dividend feed or adjustment verification
 equity,PR,2026-10-30,2026-10-29,25.32999992370605,UNVERIFIED,SAME_DATE_PRICE_CONFLICT,,,,"Conflicting recorded prices for the same ticker and price date; original rows preserved, price-step comparisons touching this date withheld"

@@ -358,6 +358,7 @@ IFF,2026-10-27,30,partial_components_not_directly_comparable,middle_half,-10.327
 IQV,2026-10-27,7,partial_components_not_directly_comparable,middle_half,-5.69438,earliest_observed_snapshot_per_ticker_per_horizon
 IQV,2026-10-27,30,partial_components_not_directly_comparable,middle_half,-9.27097,earliest_observed_snapshot_per_ticker_per_horizon
 IT,2026-10-27,7,complete_four_components,middle_half,-18.82872,earliest_observed_snapshot_per_ticker_per_horizon
+IT,2026-10-27,30,complete_four_components,middle_half,-19.67277,earliest_observed_snapshot_per_ticker_per_horizon
 QLYS,2026-10-27,7,complete_four_components,middle_half,-6.47568,earliest_observed_snapshot_per_ticker_per_horizon
 QTWO,2026-10-27,7,partial_components_not_directly_comparable,top_quartile,2.01948,earliest_observed_snapshot_per_ticker_per_horizon
 RBRK,2026-10-27,7,partial_components_not_directly_comparable,top_quartile,-12.66116,earliest_observed_snapshot_per_ticker_per_horizon
