@@ -1,14 +1,14 @@
 {
-  "run_utc": "2026-12-03T22:19:08.828376+00:00",
+  "run_utc": "2026-12-04T11:40:47.295978+00:00",
   "audit_version": "5.6",
   "baseline_initialized_this_run": false,
   "integrity_status": "PASS",
   "integrity_violations": [],
   "ledger_details": {
     "snapshots": {
-      "rows": 3094,
-      "new_fingerprints": 70,
-      "previous_fingerprints": 3024,
+      "rows": 3298,
+      "new_fingerprints": 204,
+      "previous_fingerprints": 3094,
       "duplicate_keys": 0,
       "changed_prior_rows": 0,
       "missing_prior_rows": 0,
@@ -16,9 +16,9 @@
       "examples_missing": []
     },
     "outcomes": {
-      "rows": 1986,
-      "new_fingerprints": 7,
-      "previous_fingerprints": 1979,
+      "rows": 2655,
+      "new_fingerprints": 669,
+      "previous_fingerprints": 1986,
       "duplicate_keys": 0,
       "changed_prior_rows": 0,
       "missing_prior_rows": 0,
@@ -26,8 +26,8 @@
       "examples_missing": []
     },
     "spy": {
-      "rows": 17,
-      "new_fingerprints": 0,
+      "rows": 18,
+      "new_fingerprints": 1,
       "previous_fingerprints": 17,
       "duplicate_keys": 0,
       "changed_prior_rows": 0,
@@ -36,20 +36,20 @@
       "examples_missing": []
     }
   },
-  "snapshot_count": 3094,
-  "snapshot_spy_baseline_present": 2615,
+  "snapshot_count": 3298,
+  "snapshot_spy_baseline_present": 2819,
   "snapshot_spy_baseline_missing": 479,
-  "spy_baseline_coverage_pct": 84.52,
+  "spy_baseline_coverage_pct": 85.48,
   "snapshot_invalid_prices": 0,
   "snapshot_invalid_dates": 0,
   "snapshot_future_or_out_of_order_dates": 0,
   "snapshot_stale_reference_price_gt_5_calendar_days": 0,
-  "outcome_count": 1986,
+  "outcome_count": 2655,
   "outcome_invalid_prices": 0,
   "outcome_premature_or_invalid_horizon": 0,
   "outcome_spy_matched_count": 0,
-  "outcome_spy_unmatched_count": 1986,
-  "spy_entries": 17,
+  "outcome_spy_unmatched_count": 2655,
+  "spy_entries": 18,
   "spy_invalid_rows": 0,
   "notes": "First manifest establishes integrity baseline only; it cannot verify unchanged historical data predating V5.6. No historical backfill or return claim. Benchmark price adjustments may differ from equity price adjustments."
 }

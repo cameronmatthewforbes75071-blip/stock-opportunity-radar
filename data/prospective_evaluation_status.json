@@ -1,51 +1,51 @@
 {
-  "run_utc": "2026-12-03T22:19:13.338878+00:00",
+  "run_utc": "2026-12-04T11:40:50.012789+00:00",
   "evaluation_version": "5.8",
-  "snapshot_count": 3094,
-  "outcome_count": 1986,
-  "spy_ledger_entries": 17,
+  "snapshot_count": 3298,
+  "outcome_count": 2655,
+  "spy_ledger_entries": 18,
   "integrity_status": "PASS",
   "snapshot_comparability_groups": {
-    "partial_components_not_directly_comparable": 2414,
-    "complete_four_components": 680
+    "partial_components_not_directly_comparable": 2575,
+    "complete_four_components": 723
   },
-  "spy_baseline_present": 2615,
+  "spy_baseline_present": 2819,
   "spy_baseline_missing": 479,
   "horizons": {
     "7": {
       "horizon_calendar_days": 7,
       "comparability_group": "all",
-      "snapshots": 3094,
-      "matured_eligible": 2310,
-      "pending_not_due": 784,
-      "observed": 1677,
-      "matured_missing_observation": 633,
+      "snapshots": 3298,
+      "matured_eligible": 2470,
+      "pending_not_due": 828,
+      "observed": 1777,
+      "matured_missing_observation": 693,
       "observations_with_spy": 0,
-      "baseline_spy_present": 2615,
-      "completion_pct": 72.6
+      "baseline_spy_present": 2819,
+      "completion_pct": 71.94
     },
     "30": {
       "horizon_calendar_days": 30,
       "comparability_group": "all",
-      "snapshots": 3094,
-      "matured_eligible": 1235,
-      "pending_not_due": 1859,
-      "observed": 309,
-      "matured_missing_observation": 926,
+      "snapshots": 3298,
+      "matured_eligible": 1481,
+      "pending_not_due": 1817,
+      "observed": 878,
+      "matured_missing_observation": 603,
       "observations_with_spy": 0,
-      "baseline_spy_present": 2615,
-      "completion_pct": 25.02
+      "baseline_spy_present": 2819,
+      "completion_pct": 59.28
     },
     "90": {
       "horizon_calendar_days": 90,
       "comparability_group": "all",
-      "snapshots": 3094,
+      "snapshots": 3298,
       "matured_eligible": 0,
-      "pending_not_due": 3094,
+      "pending_not_due": 3298,
       "observed": 0,
       "matured_missing_observation": 0,
       "observations_with_spy": 0,
-      "baseline_spy_present": 2615
+      "baseline_spy_present": 2819
     }
   },
   "notes": "Read-only snapshot-field comparability recovery; prospective-only cohorts. Completion is observation coverage, not investment return. No retrospective benchmarks, scoring changes, total-return estimates, or demonstrated alpha."
