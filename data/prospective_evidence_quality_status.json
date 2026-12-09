@@ -1,21 +1,21 @@
 {
   "version": "6.0",
-  "run_utc": "2026-12-04T11:40:50.862953+00:00",
+  "run_utc": "2026-12-09T07:55:17.243286+00:00",
   "integrity_status": "PASS",
-  "snapshot_count": 3298,
-  "validated_outcome_count": 2655,
+  "snapshot_count": 3367,
+  "validated_outcome_count": 3311,
   "one_per_ticker_horizon_count": 429,
-  "excluded_repeated_ticker_observations": 2226,
+  "excluded_repeated_ticker_observations": 2882,
   "price_adjustment_validation": "UNVERIFIED",
   "spy_relative_results": "WITHHELD",
   "significance_claim": "WITHHELD_DEPENDENCE_AND_SAMPLE_SIZE",
   "horizons": {
     "7": {
-      "original_observations": 1777,
+      "original_observations": 2166,
       "selected_unique_tickers": 221
     },
     "30": {
-      "original_observations": 878,
+      "original_observations": 1145,
       "selected_unique_tickers": 208
     },
     "90": {

@@ -1,10 +1,11 @@
 {
-  "run_utc": "2026-12-04T11:40:45.260141+00:00",
+  "run_utc": "2026-12-09T07:55:08.350367+00:00",
   "version": "6.5.1",
   "policy": "PRIOR_COMPLETED_DAY_ONLY_AND_QUARANTINE",
   "blocked_tickers": [
     "AAON",
     "AESI",
+    "AEVA",
     "APP",
     "CRCT",
     "GDYN",
@@ -34,10 +35,10 @@
   "spy_benchmark_blocked": true,
   "deferred_counts": {
     "unconfirmed_or_same_day": 0,
-    "unresolved_ticker": 340,
-    "no_completed_due_price": 552
+    "unresolved_ticker": 36,
+    "no_completed_due_price": 69
   },
   "historical_outcomes_rewritten": false,
-  "new_price_observations": 669,
-  "existing_outcomes_preserved": 1986
+  "new_price_observations": 656,
+  "existing_outcomes_preserved": 2655
 }

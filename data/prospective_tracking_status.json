@@ -1,13 +1,13 @@
 {
-  "run_utc": "2026-12-04T11:40:45.260141+00:00",
-  "total_unique_snapshots": 3298,
-  "new_snapshots": 204,
-  "total_price_observations": 2655,
-  "new_price_observations": 669,
-  "spy_ledger_entries": 18,
+  "run_utc": "2026-12-09T07:55:08.350367+00:00",
+  "total_unique_snapshots": 3367,
+  "new_snapshots": 69,
+  "total_price_observations": 3311,
+  "new_price_observations": 656,
+  "spy_ledger_entries": 19,
   "new_spy_ledger_entries": 1,
-  "new_outcomes_without_matching_spy": 669,
-  "eligible_but_price_not_mature": 552,
+  "new_outcomes_without_matching_spy": 656,
+  "eligible_but_price_not_mature": 69,
   "tracked_horizons_calendar_days": [
     7,
     30,
@@ -19,6 +19,7 @@
     "blocked_tickers": [
       "AAON",
       "AESI",
+      "AEVA",
       "APP",
       "CRCT",
       "GDYN",
@@ -48,8 +49,8 @@
     "spy_benchmark_blocked": true,
     "deferred_counts": {
       "unconfirmed_or_same_day": 0,
-      "unresolved_ticker": 340,
-      "no_completed_due_price": 552
+      "unresolved_ticker": 36,
+      "no_completed_due_price": 69
     },
     "historical_outcomes_rewritten": false
   },

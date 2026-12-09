@@ -1,3 +1,6 @@
 ticker,reason,failure_class
-FDVS,Less than 20 daily observations,insufficient_history
-NTH,No usable closing prices,unclassified_error
+RITR,Less than 20 daily observations,insufficient_history
+TRLN,No usable closing prices,unclassified_error
+TSGB,Less than 20 daily observations,insufficient_history
+ZYMX,Less than 20 daily observations,insufficient_history
+NTH,Less than 20 daily observations,insufficient_history
