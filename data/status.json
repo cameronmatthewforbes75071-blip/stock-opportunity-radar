@@ -1,30 +1,30 @@
 {
-  "run_utc": "2026-12-09T07:54:10+00:00",
-  "universe_coverage_attempted": 5591,
+  "run_utc": "2026-12-10T11:29:09+00:00",
+  "universe_coverage_attempted": 5592,
   "universe_coverage_pct": 100.0,
-  "last_results_qualified_count": 2004,
+  "last_results_qualified_count": 1990,
   "universe_coverage_unattempted": 0,
-  "universe_price_data_verified": 5495,
-  "universe_price_data_verified_pct": 98.28,
-  "universe_price_data_unverified": 96,
+  "universe_price_data_verified": 5494,
+  "universe_price_data_verified_pct": 98.25,
+  "universe_price_data_unverified": 98,
   "coverage_scope": "Attempted from current universe source: nasdaqtrader-symbol-directory (best-effort common-equity filter); some requests may have failed",
   "universe_source": "nasdaqtrader-symbol-directory (best-effort common-equity filter)",
-  "universe_count": 5591,
+  "universe_count": 5592,
   "tickers_attempted": 1251,
   "regular_tickers_attempted": 1250,
   "retry_tickers_attempted": 1,
   "retry_symbols": [
-    "NTH"
+    "TRLN"
   ],
-  "retry_recovered_count": 0,
-  "retry_failed_count": 1,
+  "retry_recovered_count": 1,
+  "retry_failed_count": 0,
   "failure_types": {
     "insufficient_history": 4,
     "unclassified_error": 1
   },
-  "qualifying_price_liquidity": 448,
+  "qualifying_price_liquidity": 423,
   "failed_price_requests": 5,
-  "short_history_60_200_qualified": 8,
+  "short_history_60_200_qualified": 14,
   "early_history_20_59_qualified": 0,
   "limited_history_watchlist_size": 71,
   "fundamental_enrichments": 5,
@@ -37,8 +37,8 @@
   "sec_quarterly_success_count": 0,
   "sec_quarterly_failure_details": {},
   "sec_configured": true,
-  "stored_candidates": 2241,
-  "next_cursor": 2178,
+  "stored_candidates": 2248,
+  "next_cursor": 3447,
   "batch_size_configured": 1250,
   "retry_limit_configured": 20,
   "price_request_success_or_filtered": 1246,
@@ -46,9 +46,9 @@
   "last_run_verified_price_pct": 99.6,
   "last_run_failed_price_symbols": 5,
   "last_run_outcome_counts": {
-    "full_history_qualified": 448,
-    "limited_history_qualified": 8,
-    "price_valid_filtered_out": 790,
+    "full_history_qualified": 423,
+    "limited_history_qualified": 14,
+    "price_valid_filtered_out": 809,
     "price_failed": 5
   },
   "last_run_reconciliation_passed": true,
@@ -62,25 +62,25 @@
   },
   "benchmark_target_batch_size": 1250,
   "coverage_cycle": {
-    "universe_size": 5591,
-    "lifetime_unique_attempted": 5591,
-    "lifetime_unique_price_verified": 5495,
+    "universe_size": 5592,
+    "lifetime_unique_attempted": 5592,
+    "lifetime_unique_price_verified": 5494,
     "first_discovery_pass_attempted_all": true,
     "remaining_never_attempted": 0,
     "attempted_today_utc": 1251,
     "price_verified_today_utc": 1246,
-    "price_verified_at_or_after_expected_session": 1246,
-    "expected_session_date": "2026-12-08",
+    "price_verified_at_or_after_expected_session": 2492,
+    "expected_session_date": "2026-12-09",
     "price_candle_current_session_lifetime": 1246,
     "price_candle_date_unknown_for_verified": 6,
     "warning": "Current-session candle counter uses saved candle dates, not retrieval timestamps. Earlier verification rows may lack candle dates until refreshed. Neither confirms independent price accuracy."
   },
   "regular_selection": {
-    "unattempted_prior_to_run": 6,
-    "new_discovery_symbols_selected": 6,
+    "unattempted_prior_to_run": 4,
+    "new_discovery_symbols_selected": 4,
     "verification_backfill_symbols_selected": 0,
     "verification_backfill_tickers": [],
-    "refresh_symbols_selected": 1244,
+    "refresh_symbols_selected": 1246,
     "selection_policy": "unattempted-first, then unverified (excluding cooldown failures), then oldest attempted"
   },
   "verified_data_backfill": {
@@ -102,7 +102,7 @@
   "price_candle_dates_recorded": 1246,
   "market_session_freshness": {
     "exchange_calendar": "XNYS",
-    "expected_latest_completed_session": "2026-12-08",
+    "expected_latest_completed_session": "2026-12-09",
     "settlement_grace_minutes": 90,
     "verified_symbols_evaluated": 1246,
     "session_age_buckets": {
@@ -121,43 +121,43 @@
   },
   "last_run_failure_details": [
     {
-      "ticker": "RITR",
+      "ticker": "NACB",
       "reason": "Less than 20 daily observations",
       "failure_class": "insufficient_history"
     },
     {
-      "ticker": "TRLN",
+      "ticker": "AOMC",
       "reason": "No usable closing prices",
       "failure_class": "unclassified_error"
     },
     {
-      "ticker": "TSGB",
+      "ticker": "BHAI",
       "reason": "Less than 20 daily observations",
       "failure_class": "insufficient_history"
     },
     {
-      "ticker": "ZYMX",
+      "ticker": "JDZG",
       "reason": "Less than 20 daily observations",
       "failure_class": "insufficient_history"
     },
     {
-      "ticker": "NTH",
+      "ticker": "MYSZ",
       "reason": "Less than 20 daily observations",
       "failure_class": "insufficient_history"
     }
   ],
-  "last_run_verified_regular_symbols": 1246,
+  "last_run_verified_regular_symbols": 1245,
   "last_run_unclassified_failure_symbols": [
-    "TRLN"
+    "AOMC"
   ],
   "last_run_failed_symbols": [
-    "NTH",
-    "RITR",
-    "TRLN",
-    "TSGB",
-    "ZYMX"
+    "AOMC",
+    "BHAI",
+    "JDZG",
+    "MYSZ",
+    "NACB"
   ],
-  "last_run_filtered_or_unranked": 798,
-  "last_run_verified_retries": 0,
+  "last_run_filtered_or_unranked": 823,
+  "last_run_verified_retries": 1,
   "note": "V4.6: prioritize never-attempted symbols, then refresh oldest attempted; distinguish lifetime price verification from expected-session coverage; 1250-symbol controlled benchmark, seven-day cooldown after 3 failed attempts, XNYS session-aware candle diagnostics (plus separate calendar-day age);  per-provider exception fallback; every requested symbol has one terminal result and counts reconcile. Attempted coverage and verified-price coverage are separate. Historical V3.x attempts are not retroactively counted as verified. Universe directory is best-effort and not guaranteed complete. Provider data may be missing, stale, or throttled. SEC work is separate. No live trades."
 }
