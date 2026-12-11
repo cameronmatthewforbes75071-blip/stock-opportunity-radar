@@ -1,6 +1,3 @@
 ticker,reason,failure_class
-NACB,Less than 20 daily observations,insufficient_history
-AOMC,No usable closing prices,unclassified_error
-BHAI,Less than 20 daily observations,insufficient_history
-JDZG,Less than 20 daily observations,insufficient_history
-MYSZ,Less than 20 daily observations,insufficient_history
+GVAI,No usable closing prices,unclassified_error
+SNTI,Less than 20 daily observations,insufficient_history
