@@ -1,3 +1,1 @@
 ticker,reason,failure_class
-GVAI,No usable closing prices,unclassified_error
-SNTI,Less than 20 daily observations,insufficient_history

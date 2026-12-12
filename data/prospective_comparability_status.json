@@ -1,14 +1,14 @@
 {
-  "run_utc": "2026-12-11T12:16:40.706981+00:00",
+  "run_utc": "2026-12-12T12:29:26.833702+00:00",
   "recovery_version": "5.8",
-  "total_snapshot_rows": 3561,
+  "total_snapshot_rows": 3765,
   "recovered_group_counts": {
-    "partial_components_not_directly_comparable": 2767,
-    "complete_four_components": 794
+    "partial_components_not_directly_comparable": 2930,
+    "complete_four_components": 835
   },
   "evidence_counts": {
-    "recorded_snapshot_partial_components": 2767,
-    "recorded_snapshot_four_components": 794
+    "recorded_snapshot_partial_components": 2930,
+    "recorded_snapshot_four_components": 835
   },
   "historical_snapshot_rows_modified": 0,
   "note": "Read-only evidence from original snapshot label/component values. Unknown remains unknown. No current scoring data, retroactive fundamentals, or amended audit manifest."
