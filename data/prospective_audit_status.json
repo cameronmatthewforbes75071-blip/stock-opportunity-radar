@@ -1,14 +1,14 @@
 {
-  "run_utc": "2026-12-12T12:29:22.427712+00:00",
+  "run_utc": "2026-12-15T17:01:18.778584+00:00",
   "audit_version": "5.6",
   "baseline_initialized_this_run": false,
   "integrity_status": "PASS",
   "integrity_violations": [],
   "ledger_details": {
     "snapshots": {
-      "rows": 3765,
-      "new_fingerprints": 204,
-      "previous_fingerprints": 3561,
+      "rows": 3881,
+      "new_fingerprints": 116,
+      "previous_fingerprints": 3765,
       "duplicate_keys": 0,
       "changed_prior_rows": 0,
       "missing_prior_rows": 0,
@@ -17,8 +17,8 @@
     },
     "outcomes": {
       "rows": 3962,
-      "new_fingerprints": 529,
-      "previous_fingerprints": 3433,
+      "new_fingerprints": 0,
+      "previous_fingerprints": 3962,
       "duplicate_keys": 0,
       "changed_prior_rows": 0,
       "missing_prior_rows": 0,
@@ -27,8 +27,8 @@
     },
     "spy": {
       "rows": 22,
-      "new_fingerprints": 1,
-      "previous_fingerprints": 21,
+      "new_fingerprints": 0,
+      "previous_fingerprints": 22,
       "duplicate_keys": 0,
       "changed_prior_rows": 0,
       "missing_prior_rows": 0,
@@ -36,10 +36,10 @@
       "examples_missing": []
     }
   },
-  "snapshot_count": 3765,
+  "snapshot_count": 3881,
   "snapshot_spy_baseline_present": 3286,
-  "snapshot_spy_baseline_missing": 479,
-  "spy_baseline_coverage_pct": 87.28,
+  "snapshot_spy_baseline_missing": 595,
+  "spy_baseline_coverage_pct": 84.67,
   "snapshot_invalid_prices": 0,
   "snapshot_invalid_dates": 0,
   "snapshot_future_or_out_of_order_dates": 0,

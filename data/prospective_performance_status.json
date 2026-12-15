@@ -1,15 +1,15 @@
 {
   "version": "5.9",
-  "run_utc": "2026-12-12T12:29:27.775829+00:00",
+  "run_utc": "2026-12-15T17:01:25.232541+00:00",
   "integrity_status": "PASS",
-  "snapshot_count": 3765,
+  "snapshot_count": 3881,
   "outcome_count": 3962,
   "validated_outcome_count": 3962,
   "invalid_outcome_count": 0,
   "summary_cohort_count": 13,
   "classification_counts": {
-    "partial_components_not_directly_comparable": 2930,
-    "complete_four_components": 835
+    "partial_components_not_directly_comparable": 3029,
+    "complete_four_components": 852
   },
   "horizons": {
     "7": {
