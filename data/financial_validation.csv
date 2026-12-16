@@ -176,6 +176,8 @@ BBW,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual a
 BBWI,data_ready_for_manual_review,manual_validation_needed,annual_period_old,1,SEC annual and quarterly,2026-08-01
 BC,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-10-03
 BEN,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-30
+BFAM,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-30
+BG,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-30
 BGC,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-30
 BHC,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-06-30
 BILL,data_ready_for_manual_review,manual_validation_needed,quarterly_period_old,1,SEC annual and quarterly,2026-06-30
@@ -351,6 +353,7 @@ IDA,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual a
 IDXX,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-30
 IEX,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-30
 IMAX,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-06-30
+IMMR,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-10-31
 IMO,partial_financial_research,unverified_provider_metadata,sec_provenance_not_established,1,Non-SEC / not established,
 INDV,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-30
 INGM,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-26
@@ -378,6 +381,7 @@ LFST,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual 
 LH,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-06-30
 LHX,data_ready_for_manual_review,manual_validation_needed,annual_period_old,1,SEC annual and quarterly,2026-10-02
 LIN,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-30
+LINC,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-30
 LITE,data_ready_for_manual_review,manual_validation_needed,quarterly_period_old,1,SEC annual and quarterly,2026-06-27
 LIVN,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-06-30
 LNG,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-06-30
@@ -704,7 +708,13 @@ BALL,data_ready_for_manual_review,manual_validation_needed,quarterly_period_old,
 BBNX,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-30
 BCO,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-30
 BEAM,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-30
+BFLY,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-30
+BHF,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-30
 BJRI,data_ready_for_manual_review,manual_validation_needed,annual_period_old,1,SEC annual and quarterly,2026-09-29
+BKD,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-30
+BKR,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-30
+BKU,data_ready_for_manual_review,manual_validation_needed,profit_margin_scale_review,1,SEC annual and quarterly,2026-09-30
+BKV,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-30
 BLCO,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-06-30
 BLZE,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-30
 BMY,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-30
@@ -791,6 +801,7 @@ EPAC,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual 
 EPC,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-06-30
 EPD,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-06-30
 EPR,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-30
+EPRT,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-30
 EQH,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-06-30
 EQIX,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-30
 ES,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-06-30
@@ -816,6 +827,7 @@ FROG,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual 
 FRPT,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-06-30
 FRT,data_ready_for_manual_review,manual_validation_needed,annual_period_old; quarterly_period_old,2,SEC annual and quarterly,2026-03-31
 FSLY,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-06-30
+FTAI,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-30
 FTNT,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-06-30
 FTRE,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-06-30
 FULT,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-06-30
@@ -844,6 +856,7 @@ HPE,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual a
 HPQ,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-07-31
 HRI,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-30
 HRL,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-07-26
+HROW,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-30
 HSIC,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-06-27
 HST,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-06-30
 HTFL,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-06-30
@@ -863,6 +876,8 @@ IOT,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual a
 IOVA,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-30
 IQV,data_ready_for_manual_review,manual_validation_needed,quarterly_period_old,1,SEC annual and quarterly,2026-03-31
 IR,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-30
+IRT,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-30
+IRTC,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-30
 ISRG,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-30
 ITT,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-07-04
 J,data_ready_for_manual_review,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-06-26
@@ -1184,6 +1199,10 @@ BETA,partial_financial_research,manual_validation_needed,profit_margin_scale_rev
 BETR,partial_financial_research,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-30
 BFH,partial_financial_research,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-30
 BHVN,partial_financial_research,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-06-30
+BIOA,partial_financial_research,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-30
+BKKT,partial_financial_research,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-30
+BKNG,partial_financial_research,manual_validation_needed,quarterly_period_old,1,SEC annual and quarterly,2025-12-31
+BKSY,partial_financial_research,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-30
 BRBR,partial_financial_research,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-30
 BRCB,partial_financial_research,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-30
 BSX,partial_financial_research,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-30
@@ -1205,6 +1224,7 @@ DTE,partial_financial_research,manual_validation_needed,quarterly_period_old,1,S
 EGBN,partial_financial_research,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-06-30
 ELS,partial_financial_research,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-30
 ESS,partial_financial_research,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-06-30
+EVLV,partial_financial_research,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-30
 EWBC,partial_financial_research,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-06-30
 FCF,partial_financial_research,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-06-30
 FE,partial_financial_research,manual_validation_needed,quarterly_period_old,1,SEC annual and quarterly,2026-03-31
@@ -1231,6 +1251,7 @@ KBR,partial_financial_research,manual_validation_needed,annual_period_old,1,SEC 
 KKR,partial_financial_research,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-30
 KOD,partial_financial_research,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-06-30
 KRC,partial_financial_research,manual_validation_needed,quarterly_period_old,1,SEC annual and quarterly,2026-03-31
+KRSA,partial_financial_research,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-30
 LIFE,partial_financial_research,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-30
 LILAK,partial_financial_research,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-06-30
 LPG,partial_financial_research,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-06-30
@@ -1328,6 +1349,10 @@ AVAV,partial_financial_research,basic_checks_passed_not_audited,,0,SEC annual an
 AXS,partial_financial_research,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-30
 BA,partial_financial_research,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-30
 BBDC,partial_financial_research,manual_validation_needed,quarterly_period_old,1,SEC annual and quarterly,2026-03-31
+BCAX,partial_financial_research,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-30
+BCRX,partial_financial_research,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-30
+BCSF,partial_financial_research,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-30
+BEAG,partial_financial_research,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-30
 BXSL,partial_financial_research,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-06-30
 CGBD,partial_financial_research,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-09-30
 CHYM,partial_financial_research,basic_checks_passed_not_audited,,0,SEC annual and quarterly,2026-06-30
@@ -1428,29 +1453,13 @@ B,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,No
 BBAR,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 BBVA,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 BCAT,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
-BCAX,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 BCE,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
-BCRX,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 BCS,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
-BCSF,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 BDJ,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
-BEAG,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 BEPC,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
-BFAM,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
-BFLY,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
-BG,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
-BHF,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
-BIOA,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 BIP,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 BIPC,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 BIRK,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
-BKD,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
-BKKT,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
-BKNG,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
-BKR,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
-BKSY,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
-BKU,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
-BKV,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 BLBD,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 BLDR,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 BLSH,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
@@ -1617,7 +1626,6 @@ EMN,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,
 ENB,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 ENPH,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 ENS,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
-EPRT,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 EPRX,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 EQPT,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 EQT,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
@@ -1675,12 +1683,12 @@ FOXF,technical_discovery_only,no_financial_data,sec_provenance_not_established,1
 FPI,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 FPS,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 FR,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
+FRME,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 FRNM,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 FSCO,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 FSLR,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 FSM,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 FSS,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
-FTAI,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 FTH,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 FTI,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 FTS,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
@@ -1690,6 +1698,7 @@ FUN,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,
 FVRR,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 GAB,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 GBX,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
+GENB,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 GENI,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 GEV,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 GFS,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
@@ -1744,7 +1753,6 @@ HOOD,technical_discovery_only,no_financial_data,sec_provenance_not_established,1
 HOPE,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 HOS,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 HPP,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
-HROW,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 HSBC,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 HTLD,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 HUBB,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
@@ -1783,8 +1791,6 @@ IONQ,technical_discovery_only,no_financial_data,sec_provenance_not_established,1
 IONS,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 IP,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 IREN,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
-IRT,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
-IRTC,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 IVR,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 IVT,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 JACK,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
@@ -1815,6 +1821,7 @@ KODK,technical_discovery_only,no_financial_data,sec_provenance_not_established,1
 KREF,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 KRG,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 KRMN,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
+KRNY,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 KSPI,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 KT,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 KTOS,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
@@ -1830,7 +1837,6 @@ LEU,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,
 LGN,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 LIF,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 LII,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
-LINC,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 LINE,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 LKQ,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 LMND,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
@@ -1979,6 +1985,7 @@ ONDS,technical_discovery_only,no_financial_data,sec_provenance_not_established,1
 ONON,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 ONTO,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 OPFI,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
+OPRA,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 OR,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 ORA,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,
 ORC,technical_discovery_only,no_financial_data,sec_provenance_not_established,1,Non-SEC / not established,

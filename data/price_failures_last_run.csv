@@ -1,3 +1,2 @@
 ticker,reason,failure_class
-FBLL,Less than 20 daily observations,insufficient_history
-SLTE,Less than 20 daily observations,insufficient_history
+NTAQ,No usable closing prices,unclassified_error
