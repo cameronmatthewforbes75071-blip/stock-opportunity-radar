@@ -1,13 +1,13 @@
 {
-  "run_utc": "2026-12-16T10:21:29.010355+00:00",
-  "total_unique_snapshots": 4078,
-  "new_snapshots": 197,
-  "total_price_observations": 4318,
-  "new_price_observations": 356,
-  "spy_ledger_entries": 23,
+  "run_utc": "2026-12-17T03:28:32.505151+00:00",
+  "total_unique_snapshots": 4198,
+  "new_snapshots": 120,
+  "total_price_observations": 4321,
+  "new_price_observations": 3,
+  "spy_ledger_entries": 24,
   "new_spy_ledger_entries": 1,
-  "new_outcomes_without_matching_spy": 356,
-  "eligible_but_price_not_mature": 69,
+  "new_outcomes_without_matching_spy": 3,
+  "eligible_but_price_not_mature": 171,
   "tracked_horizons_calendar_days": [
     7,
     30,
@@ -49,8 +49,8 @@
     "spy_benchmark_blocked": true,
     "deferred_counts": {
       "unconfirmed_or_same_day": 0,
-      "unresolved_ticker": 140,
-      "no_completed_due_price": 69
+      "unresolved_ticker": 518,
+      "no_completed_due_price": 171
     },
     "historical_outcomes_rewritten": false
   },
