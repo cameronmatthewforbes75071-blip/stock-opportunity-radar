@@ -4320,3 +4320,9 @@ EQH,2026-12-04,7,partial_components_not_directly_comparable,27.7,bottom_quartile
 QTWO,2026-12-04,7,partial_components_not_directly_comparable,73.0,top_quartile,2026-12-03,2026-12-16,-13.47087,unavailable,,,valid_observation
 RBRK,2026-12-04,7,partial_components_not_directly_comparable,72.4,top_quartile,2026-12-03,2026-12-16,-4.42984,unavailable,,,valid_observation
 QLYS,2026-12-04,7,complete_four_components,65.4,middle_half,2026-12-03,2026-12-16,-7.96471,unavailable,,,valid_observation
+RRC,2026-12-04,7,partial_components_not_directly_comparable,91.0,top_quartile,2026-12-03,2026-12-17,-10.66454,unavailable,,,valid_observation
+ROP,2026-12-04,7,partial_components_not_directly_comparable,69.6,top_quartile,2026-12-03,2026-12-17,-8.2554,unavailable,,,valid_observation
+RMD,2026-12-04,7,partial_components_not_directly_comparable,68.7,top_quartile,2026-12-03,2026-12-17,0.89362,unavailable,,,valid_observation
+RPRX,2026-12-04,7,partial_components_not_directly_comparable,67.4,middle_half,2026-12-03,2026-12-16,-7.39973,unavailable,,,valid_observation
+RVTY,2026-12-04,7,partial_components_not_directly_comparable,63.0,middle_half,2026-12-03,2026-12-17,1.10997,unavailable,,,valid_observation
+RHI,2026-12-04,7,partial_components_not_directly_comparable,51.2,middle_half,2026-12-03,2026-12-17,-7.16003,unavailable,,,valid_observation
