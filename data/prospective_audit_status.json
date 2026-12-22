@@ -1,14 +1,14 @@
 {
-  "run_utc": "2026-12-19T02:31:54.083363+00:00",
+  "run_utc": "2026-12-22T04:08:34.746991+00:00",
   "audit_version": "5.6",
   "baseline_initialized_this_run": false,
   "integrity_status": "PASS",
   "integrity_violations": [],
   "ledger_details": {
     "snapshots": {
-      "rows": 4557,
-      "new_fingerprints": 226,
-      "previous_fingerprints": 4331,
+      "rows": 4756,
+      "new_fingerprints": 199,
+      "previous_fingerprints": 4557,
       "duplicate_keys": 0,
       "changed_prior_rows": 0,
       "missing_prior_rows": 0,
@@ -16,9 +16,9 @@
       "examples_missing": []
     },
     "outcomes": {
-      "rows": 4370,
-      "new_fingerprints": 43,
-      "previous_fingerprints": 4327,
+      "rows": 4623,
+      "new_fingerprints": 253,
+      "previous_fingerprints": 4370,
       "duplicate_keys": 0,
       "changed_prior_rows": 0,
       "missing_prior_rows": 0,
@@ -26,9 +26,9 @@
       "examples_missing": []
     },
     "spy": {
-      "rows": 26,
+      "rows": 27,
       "new_fingerprints": 1,
-      "previous_fingerprints": 25,
+      "previous_fingerprints": 26,
       "duplicate_keys": 0,
       "changed_prior_rows": 0,
       "missing_prior_rows": 0,
@@ -36,20 +36,20 @@
       "examples_missing": []
     }
   },
-  "snapshot_count": 4557,
-  "snapshot_spy_baseline_present": 3962,
+  "snapshot_count": 4756,
+  "snapshot_spy_baseline_present": 4161,
   "snapshot_spy_baseline_missing": 595,
-  "spy_baseline_coverage_pct": 86.94,
+  "spy_baseline_coverage_pct": 87.49,
   "snapshot_invalid_prices": 0,
   "snapshot_invalid_dates": 0,
   "snapshot_future_or_out_of_order_dates": 0,
   "snapshot_stale_reference_price_gt_5_calendar_days": 0,
-  "outcome_count": 4370,
+  "outcome_count": 4623,
   "outcome_invalid_prices": 0,
   "outcome_premature_or_invalid_horizon": 0,
   "outcome_spy_matched_count": 0,
-  "outcome_spy_unmatched_count": 4370,
-  "spy_entries": 26,
+  "outcome_spy_unmatched_count": 4623,
+  "spy_entries": 27,
   "spy_invalid_rows": 0,
   "notes": "First manifest establishes integrity baseline only; it cannot verify unchanged historical data predating V5.6. No historical backfill or return claim. Benchmark price adjustments may differ from equity price adjustments."
 }

@@ -1,11 +1,11 @@
 {
   "version": "6.4",
-  "run_utc": "2026-12-19T02:32:07.446893+00:00",
+  "run_utc": "2026-12-22T04:08:53.927294+00:00",
   "integrity_status": "PASS",
-  "snapshot_count": 4557,
-  "spy_ledger_entries": 26,
-  "diagnostic_rows": 4583,
-  "distinct_price_date_steps_checked": 1769,
+  "snapshot_count": 4756,
+  "spy_ledger_entries": 27,
+  "diagnostic_rows": 4783,
+  "distinct_price_date_steps_checked": 1831,
   "large_price_steps_requiring_review": 6,
   "conflicting_same_date_groups": 26,
   "conflicting_same_date_details": [
@@ -194,7 +194,7 @@
   ],
   "row_flags": {
     "NO_PRIOR_DISTINCT_DATE": 515,
-    "NO_LARGE_STEP_DETECTED": 4005,
+    "NO_LARGE_STEP_DETECTED": 4205,
     "LARGE_STEP_REVIEW": 6,
     "SAME_DATE_PRICE_CONFLICT": 57
   },
