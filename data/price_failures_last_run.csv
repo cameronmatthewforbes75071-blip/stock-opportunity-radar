@@ -1,1 +1,4 @@
 ticker,reason,failure_class
+IPXX,No usable closing prices,unclassified_error
+OAKH,No usable closing prices,unclassified_error
+SOS,Less than 20 daily observations,insufficient_history

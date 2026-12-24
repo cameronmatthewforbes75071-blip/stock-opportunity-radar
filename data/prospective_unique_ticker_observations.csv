@@ -392,6 +392,8 @@ IQV,2026-10-27,7,partial_components_not_directly_comparable,middle_half,-5.69438
 IQV,2026-10-27,30,partial_components_not_directly_comparable,middle_half,-9.27097,earliest_observed_snapshot_per_ticker_per_horizon
 IT,2026-10-27,7,complete_four_components,middle_half,-18.82872,earliest_observed_snapshot_per_ticker_per_horizon
 IT,2026-10-27,30,complete_four_components,middle_half,-19.67277,earliest_observed_snapshot_per_ticker_per_horizon
+PRGS,2026-10-27,7,partial_components_not_directly_comparable,top_quartile,-35.75902,earliest_observed_snapshot_per_ticker_per_horizon
+PRGS,2026-10-27,30,partial_components_not_directly_comparable,top_quartile,-35.75902,earliest_observed_snapshot_per_ticker_per_horizon
 QLYS,2026-10-27,7,complete_four_components,middle_half,-6.47568,earliest_observed_snapshot_per_ticker_per_horizon
 QLYS,2026-10-27,30,complete_four_components,middle_half,8.23895,earliest_observed_snapshot_per_ticker_per_horizon
 QTWO,2026-10-27,7,partial_components_not_directly_comparable,top_quartile,2.01948,earliest_observed_snapshot_per_ticker_per_horizon
