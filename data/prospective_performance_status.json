@@ -1,23 +1,23 @@
 {
   "version": "5.9",
-  "run_utc": "2026-12-24T03:39:51.894088+00:00",
+  "run_utc": "2026-12-25T03:23:34.307340+00:00",
   "integrity_status": "PASS",
-  "snapshot_count": 4928,
-  "outcome_count": 4714,
-  "validated_outcome_count": 4714,
+  "snapshot_count": 5135,
+  "outcome_count": 5121,
+  "validated_outcome_count": 5121,
   "invalid_outcome_count": 0,
   "summary_cohort_count": 14,
   "classification_counts": {
-    "partial_components_not_directly_comparable": 3822,
-    "complete_four_components": 1106
+    "partial_components_not_directly_comparable": 3984,
+    "complete_four_components": 1151
   },
   "horizons": {
     "7": {
-      "observations": 3161,
+      "observations": 3463,
       "cohorts_with_observations": 7
     },
     "30": {
-      "observations": 1553,
+      "observations": 1658,
       "cohorts_with_observations": 7
     },
     "90": {
