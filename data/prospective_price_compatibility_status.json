@@ -1,13 +1,13 @@
 {
   "version": "6.4",
-  "run_utc": "2026-12-25T03:23:42.137879+00:00",
+  "run_utc": "2026-12-26T03:18:49.754957+00:00",
   "integrity_status": "PASS",
-  "snapshot_count": 5135,
-  "spy_ledger_entries": 30,
-  "diagnostic_rows": 5165,
-  "distinct_price_date_steps_checked": 1979,
+  "snapshot_count": 5362,
+  "spy_ledger_entries": 31,
+  "diagnostic_rows": 5393,
+  "distinct_price_date_steps_checked": 2047,
   "large_price_steps_requiring_review": 6,
-  "conflicting_same_date_groups": 26,
+  "conflicting_same_date_groups": 27,
   "conflicting_same_date_details": [
     {
       "record_type": "equity",
@@ -165,6 +165,13 @@
     },
     {
       "record_type": "equity",
+      "ticker": "BDX",
+      "price_date": "2026-12-24",
+      "distinct_recorded_prices": 2,
+      "kind": "POSSIBLE_PRECISION_VARIATION"
+    },
+    {
+      "record_type": "equity",
       "ticker": "NWE",
       "price_date": "2026-10-29",
       "distinct_recorded_prices": 2,
@@ -194,9 +201,9 @@
   ],
   "row_flags": {
     "NO_PRIOR_DISTINCT_DATE": 515,
-    "NO_LARGE_STEP_DETECTED": 4587,
+    "NO_LARGE_STEP_DETECTED": 4813,
     "LARGE_STEP_REVIEW": 6,
-    "SAME_DATE_PRICE_CONFLICT": 57
+    "SAME_DATE_PRICE_CONFLICT": 59
   },
   "equity_adjustment_verified": false,
   "spy_adjustment_verified": false,

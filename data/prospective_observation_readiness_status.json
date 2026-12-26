@@ -1,37 +1,37 @@
 {
   "version": "6.3",
-  "run_utc": "2026-12-25T03:23:41.879031+00:00",
+  "run_utc": "2026-12-26T03:18:49.445964+00:00",
   "integrity_status": "PASS",
-  "snapshot_count": 5135,
-  "outcome_count": 5121,
-  "evaluated_snapshot_horizons": 15405,
+  "snapshot_count": 5362,
+  "outcome_count": 5345,
+  "evaluated_snapshot_horizons": 16086,
   "status_counts": {
-    "DUE_POTENTIAL_MISSING_OUTCOME": 671,
-    "DUE_PRICE_PREDATES_HORIZON": 376,
-    "DUE_STALE_PRICE": 353,
-    "NOT_DUE": 8884,
-    "OBSERVED": 5121
+    "DUE_POTENTIAL_MISSING_OUTCOME": 674,
+    "DUE_PRICE_PREDATES_HORIZON": 619,
+    "DUE_STALE_PRICE": 229,
+    "NOT_DUE": 9219,
+    "OBSERVED": 5345
   },
   "horizons": {
     "7": {
-      "OBSERVED": 3463,
-      "DUE_POTENTIAL_MISSING_OUTCOME": 427,
-      "DUE_STALE_PRICE": 180,
-      "DUE_PRICE_PREDATES_HORIZON": 261,
-      "NOT_DUE": 804
+      "OBSERVED": 3627,
+      "DUE_POTENTIAL_MISSING_OUTCOME": 429,
+      "DUE_STALE_PRICE": 93,
+      "DUE_PRICE_PREDATES_HORIZON": 408,
+      "NOT_DUE": 805
     },
     "30": {
-      "OBSERVED": 1658,
-      "DUE_POTENTIAL_MISSING_OUTCOME": 244,
-      "DUE_STALE_PRICE": 173,
-      "DUE_PRICE_PREDATES_HORIZON": 115,
-      "NOT_DUE": 2945
+      "OBSERVED": 1718,
+      "DUE_POTENTIAL_MISSING_OUTCOME": 245,
+      "DUE_STALE_PRICE": 136,
+      "DUE_PRICE_PREDATES_HORIZON": 211,
+      "NOT_DUE": 3052
     },
     "90": {
-      "NOT_DUE": 5135
+      "NOT_DUE": 5362
     }
   },
-  "potential_missing_outcomes": 671,
+  "potential_missing_outcomes": 674,
   "invalid_existing_outcomes": 0,
   "historical_snapshots_modified": 0,
   "source_or_adjustment_verified": false,
